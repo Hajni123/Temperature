@@ -1,0 +1,3144 @@
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 1
+
+
+   1              		.cpu cortex-m4
+   2              		.arch armv7e-m
+   3              		.fpu fpv4-sp-d16
+   4              		.eabi_attribute 27, 1
+   5              		.eabi_attribute 28, 1
+   6              		.eabi_attribute 20, 1
+   7              		.eabi_attribute 21, 1
+   8              		.eabi_attribute 23, 3
+   9              		.eabi_attribute 24, 1
+  10              		.eabi_attribute 25, 1
+  11              		.eabi_attribute 26, 1
+  12              		.eabi_attribute 30, 2
+  13              		.eabi_attribute 34, 1
+  14              		.eabi_attribute 18, 4
+  15              		.file	"chmemcore.c"
+  16              		.file 1 "c:\\chibistudio\\tools\\gnu tools arm embedded\\10.3 2021.10\\lib\\gcc\\arm-none-eabi\\10
+  17              		.file 2 "c:\\chibistudio\\tools\\gnu tools arm embedded\\10.3 2021.10\\arm-none-eabi\\include\\mac
+  18              		.file 3 "c:\\chibistudio\\tools\\gnu tools arm embedded\\10.3 2021.10\\arm-none-eabi\\include\\sys
+  19              		.file 4 "../../chibios2111/os/oslib/include/chmemcore.h"
+  20              		.file 5 "../../chibios2111/os/oslib/src/chmemcore.c"
+  21              		.file 6 "../../chibios2111/os/rt/include/chsys.h"
+  22              		.file 7 "../../chibios2111/os/common/ports/ARMv7-M/chcore.h"
+  23              		.file 8 "../../chibios2111/os/common/ext/ARM/CMSIS/Core/Include/cmsis_gcc.h"
+  24              		.section	.gnu.debuglto_.debug_info,"e",%progbits
+  25              	.Ldebug_info0:
+  26              		.hidden	chmemcore.c.42b49682
+  27              		.weak	chmemcore.c.42b49682
+  28              	chmemcore.c.42b49682:
+  29 0000 EC020000 		.4byte	0x2ec
+  30 0004 0400     		.2byte	0x4
+  31 0006 00000000 		.4byte	.Ldebug_abbrev0
+  32 000a 04       		.byte	0x4
+  33 000b 01       		.uleb128 0x1
+  34 000c AD000000 		.4byte	.LASF37
+  35 0010 0C       		.byte	0xc
+  36 0011 1D000000 		.4byte	.LASF38
+  37 0015 92020000 		.4byte	.LASF39
+  38 0019 00000000 		.4byte	.Ldebug_line0
+  39 001d 02       		.uleb128 0x2
+  40 001e 04       		.byte	0x4
+  41 001f 05       		.byte	0x5
+  42 0020 696E7400 		.ascii	"int\000"
+  43 0024 03       		.uleb128 0x3
+  44 0025 0A000000 		.4byte	.LASF4
+  45 0029 01       		.byte	0x1
+  46 002a D1       		.byte	0xd1
+  47 002b 17       		.byte	0x17
+  48 002c 30000000 		.4byte	0x30
+  49 0030 04       		.uleb128 0x4
+  50 0031 04       		.byte	0x4
+  51 0032 07       		.byte	0x7
+  52 0033 DD010000 		.4byte	.LASF0
+  53 0037 04       		.uleb128 0x4
+  54 0038 08       		.byte	0x8
+  55 0039 05       		.byte	0x5
+  56 003a 49020000 		.4byte	.LASF1
+  57 003e 04       		.uleb128 0x4
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 2
+
+
+  58 003f 08       		.byte	0x8
+  59 0040 04       		.byte	0x4
+  60 0041 DE020000 		.4byte	.LASF2
+  61 0045 04       		.uleb128 0x4
+  62 0046 01       		.byte	0x1
+  63 0047 06       		.byte	0x6
+  64 0048 EA020000 		.4byte	.LASF3
+  65 004c 03       		.uleb128 0x3
+  66 004d 00000000 		.4byte	.LASF5
+  67 0051 02       		.byte	0x2
+  68 0052 2B       		.byte	0x2b
+  69 0053 18       		.byte	0x18
+  70 0054 58000000 		.4byte	0x58
+  71 0058 04       		.uleb128 0x4
+  72 0059 01       		.byte	0x1
+  73 005a 08       		.byte	0x8
+  74 005b 9F000000 		.4byte	.LASF6
+  75 005f 04       		.uleb128 0x4
+  76 0060 02       		.byte	0x2
+  77 0061 05       		.byte	0x5
+  78 0062 74020000 		.4byte	.LASF7
+  79 0066 04       		.uleb128 0x4
+  80 0067 02       		.byte	0x2
+  81 0068 07       		.byte	0x7
+  82 0069 99010000 		.4byte	.LASF8
+  83 006d 04       		.uleb128 0x4
+  84 006e 04       		.byte	0x4
+  85 006f 05       		.byte	0x5
+  86 0070 D5020000 		.4byte	.LASF9
+  87 0074 03       		.uleb128 0x3
+  88 0075 AC010000 		.4byte	.LASF10
+  89 0079 02       		.byte	0x2
+  90 007a 4F       		.byte	0x4f
+  91 007b 19       		.byte	0x19
+  92 007c 80000000 		.4byte	0x80
+  93 0080 04       		.uleb128 0x4
+  94 0081 04       		.byte	0x4
+  95 0082 07       		.byte	0x7
+  96 0083 87010000 		.4byte	.LASF11
+  97 0087 04       		.uleb128 0x4
+  98 0088 08       		.byte	0x8
+  99 0089 07       		.byte	0x7
+ 100 008a 88000000 		.4byte	.LASF12
+ 101 008e 03       		.uleb128 0x3
+ 102 008f EF010000 		.4byte	.LASF13
+ 103 0093 03       		.byte	0x3
+ 104 0094 18       		.byte	0x18
+ 105 0095 13       		.byte	0x13
+ 106 0096 4C000000 		.4byte	0x4c
+ 107 009a 03       		.uleb128 0x3
+ 108 009b CC020000 		.4byte	.LASF14
+ 109 009f 03       		.byte	0x3
+ 110 00a0 30       		.byte	0x30
+ 111 00a1 14       		.byte	0x14
+ 112 00a2 74000000 		.4byte	0x74
+ 113 00a6 04       		.uleb128 0x4
+ 114 00a7 01       		.byte	0x1
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 3
+
+
+ 115 00a8 08       		.byte	0x8
+ 116 00a9 EA010000 		.4byte	.LASF15
+ 117 00ad 05       		.uleb128 0x5
+ 118 00ae A6000000 		.4byte	0xa6
+ 119 00b2 06       		.uleb128 0x6
+ 120 00b3 04       		.byte	0x4
+ 121 00b4 04       		.uleb128 0x4
+ 122 00b5 01       		.byte	0x1
+ 123 00b6 02       		.byte	0x2
+ 124 00b7 FB020000 		.4byte	.LASF16
+ 125 00bb 07       		.uleb128 0x7
+ 126 00bc 08       		.byte	0x8
+ 127 00bd 04       		.byte	0x4
+ 128 00be 51       		.byte	0x51
+ 129 00bf 09       		.byte	0x9
+ 130 00c0 DF000000 		.4byte	0xdf
+ 131 00c4 08       		.uleb128 0x8
+ 132 00c5 C4020000 		.4byte	.LASF17
+ 133 00c9 04       		.byte	0x4
+ 134 00ca 55       		.byte	0x55
+ 135 00cb 0C       		.byte	0xc
+ 136 00cc DF000000 		.4byte	0xdf
+ 137 00d0 00       		.byte	0
+ 138 00d1 08       		.uleb128 0x8
+ 139 00d2 F7010000 		.4byte	.LASF18
+ 140 00d6 04       		.byte	0x4
+ 141 00d7 59       		.byte	0x59
+ 142 00d8 0C       		.byte	0xc
+ 143 00d9 DF000000 		.4byte	0xdf
+ 144 00dd 04       		.byte	0x4
+ 145 00de 00       		.byte	0
+ 146 00df 09       		.uleb128 0x9
+ 147 00e0 04       		.byte	0x4
+ 148 00e1 8E000000 		.4byte	0x8e
+ 149 00e5 03       		.uleb128 0x3
+ 150 00e6 69000000 		.4byte	.LASF19
+ 151 00ea 04       		.byte	0x4
+ 152 00eb 5A       		.byte	0x5a
+ 153 00ec 03       		.byte	0x3
+ 154 00ed BB000000 		.4byte	0xbb
+ 155 00f1 0A       		.uleb128 0xa
+ 156 00f2 C8010000 		.4byte	.LASF30
+ 157 00f6 04       		.byte	0x4
+ 158 00f7 75       		.byte	0x75
+ 159 00f8 12       		.byte	0x12
+ 160 00f9 E5000000 		.4byte	0xe5
+ 161 00fd 0B       		.uleb128 0xb
+ 162 00fe F1000000 		.4byte	0xf1
+ 163 0102 05       		.byte	0x5
+ 164 0103 3A       		.byte	0x3a
+ 165 0104 0B       		.byte	0xb
+ 166 0105 0C       		.uleb128 0xc
+ 167 0106 B7010000 		.4byte	.LASF40
+ 168 010a 05       		.byte	0x5
+ 169 010b DB       		.byte	0xdb
+ 170 010c 08       		.byte	0x8
+ 171 010d 24000000 		.4byte	0x24
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 4
+
+
+ 172 0111 0D       		.uleb128 0xd
+ 173 0112 14020000 		.4byte	.LASF23
+ 174 0116 05       		.byte	0x5
+ 175 0117 CA       		.byte	0xca
+ 176 0118 07       		.byte	0x7
+ 177 0119 B2000000 		.4byte	0xb2
+ 178 011d 50010000 		.4byte	0x150
+ 179 0121 0E       		.uleb128 0xe
+ 180 0122 F6020000 		.4byte	.LASF20
+ 181 0126 05       		.byte	0x5
+ 182 0127 CA       		.byte	0xca
+ 183 0128 21       		.byte	0x21
+ 184 0129 24000000 		.4byte	0x24
+ 185 012d 0E       		.uleb128 0xe
+ 186 012e 64020000 		.4byte	.LASF21
+ 187 0132 05       		.byte	0x5
+ 188 0133 CA       		.byte	0xca
+ 189 0134 30       		.byte	0x30
+ 190 0135 30000000 		.4byte	0x30
+ 191 0139 0E       		.uleb128 0xe
+ 192 013a 16000000 		.4byte	.LASF22
+ 193 013e 05       		.byte	0x5
+ 194 013f CA       		.byte	0xca
+ 195 0140 3E       		.byte	0x3e
+ 196 0141 24000000 		.4byte	0x24
+ 197 0145 0F       		.uleb128 0xf
+ 198 0146 7000     		.ascii	"p\000"
+ 199 0148 05       		.byte	0x5
+ 200 0149 CB       		.byte	0xcb
+ 201 014a 09       		.byte	0x9
+ 202 014b B2000000 		.4byte	0xb2
+ 203 014f 00       		.byte	0
+ 204 0150 0D       		.uleb128 0xd
+ 205 0151 7E020000 		.4byte	.LASF24
+ 206 0155 05       		.byte	0x5
+ 207 0156 B2       		.byte	0xb2
+ 208 0157 07       		.byte	0x7
+ 209 0158 B2000000 		.4byte	0xb2
+ 210 015c 8F010000 		.4byte	0x18f
+ 211 0160 0E       		.uleb128 0xe
+ 212 0161 F6020000 		.4byte	.LASF20
+ 213 0165 05       		.byte	0x5
+ 214 0166 B2       		.byte	0xb2
+ 215 0167 22       		.byte	0x22
+ 216 0168 24000000 		.4byte	0x24
+ 217 016c 0E       		.uleb128 0xe
+ 218 016d 64020000 		.4byte	.LASF21
+ 219 0171 05       		.byte	0x5
+ 220 0172 B2       		.byte	0xb2
+ 221 0173 31       		.byte	0x31
+ 222 0174 30000000 		.4byte	0x30
+ 223 0178 0E       		.uleb128 0xe
+ 224 0179 16000000 		.4byte	.LASF22
+ 225 017d 05       		.byte	0x5
+ 226 017e B2       		.byte	0xb2
+ 227 017f 3F       		.byte	0x3f
+ 228 0180 24000000 		.4byte	0x24
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 5
+
+
+ 229 0184 0F       		.uleb128 0xf
+ 230 0185 7000     		.ascii	"p\000"
+ 231 0187 05       		.byte	0x5
+ 232 0188 B3       		.byte	0xb3
+ 233 0189 09       		.byte	0x9
+ 234 018a B2000000 		.4byte	0xb2
+ 235 018e 00       		.byte	0
+ 236 018f 0D       		.uleb128 0xd
+ 237 0190 27020000 		.4byte	.LASF25
+ 238 0194 05       		.byte	0x5
+ 239 0195 91       		.byte	0x91
+ 240 0196 07       		.byte	0x7
+ 241 0197 B2000000 		.4byte	0xb2
+ 242 019b E3010000 		.4byte	0x1e3
+ 243 019f 0E       		.uleb128 0xe
+ 244 01a0 F6020000 		.4byte	.LASF20
+ 245 01a4 05       		.byte	0x5
+ 246 01a5 91       		.byte	0x91
+ 247 01a6 22       		.byte	0x22
+ 248 01a7 24000000 		.4byte	0x24
+ 249 01ab 0E       		.uleb128 0xe
+ 250 01ac 64020000 		.4byte	.LASF21
+ 251 01b0 05       		.byte	0x5
+ 252 01b1 91       		.byte	0x91
+ 253 01b2 31       		.byte	0x31
+ 254 01b3 30000000 		.4byte	0x30
+ 255 01b7 0E       		.uleb128 0xe
+ 256 01b8 16000000 		.4byte	.LASF22
+ 257 01bc 05       		.byte	0x5
+ 258 01bd 91       		.byte	0x91
+ 259 01be 3F       		.byte	0x3f
+ 260 01bf 24000000 		.4byte	0x24
+ 261 01c3 0F       		.uleb128 0xf
+ 262 01c4 7000     		.ascii	"p\000"
+ 263 01c6 05       		.byte	0x5
+ 264 01c7 92       		.byte	0x92
+ 265 01c8 0C       		.byte	0xc
+ 266 01c9 DF000000 		.4byte	0xdf
+ 267 01cd 10       		.uleb128 0x10
+ 268 01ce 01030000 		.4byte	.LASF26
+ 269 01d2 05       		.byte	0x5
+ 270 01d3 92       		.byte	0x92
+ 271 01d4 10       		.byte	0x10
+ 272 01d5 DF000000 		.4byte	0xdf
+ 273 01d9 11       		.uleb128 0x11
+ 274 01da 7F000000 		.4byte	.LASF29
+ 275 01de F3010000 		.4byte	0x1f3
+ 276 01e2 00       		.byte	0
+ 277 01e3 12       		.uleb128 0x12
+ 278 01e4 AD000000 		.4byte	0xad
+ 279 01e8 F3010000 		.4byte	0x1f3
+ 280 01ec 13       		.uleb128 0x13
+ 281 01ed 30000000 		.4byte	0x30
+ 282 01f1 13       		.byte	0x13
+ 283 01f2 00       		.byte	0
+ 284 01f3 05       		.uleb128 0x5
+ 285 01f4 E3010000 		.4byte	0x1e3
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 6
+
+
+ 286 01f8 0D       		.uleb128 0xd
+ 287 01f9 54000000 		.4byte	.LASF27
+ 288 01fd 05       		.byte	0x5
+ 289 01fe 70       		.byte	0x70
+ 290 01ff 07       		.byte	0x7
+ 291 0200 B2000000 		.4byte	0xb2
+ 292 0204 4C020000 		.4byte	0x24c
+ 293 0208 0E       		.uleb128 0xe
+ 294 0209 F6020000 		.4byte	.LASF20
+ 295 020d 05       		.byte	0x5
+ 296 020e 70       		.byte	0x70
+ 297 020f 23       		.byte	0x23
+ 298 0210 24000000 		.4byte	0x24
+ 299 0214 0E       		.uleb128 0xe
+ 300 0215 64020000 		.4byte	.LASF21
+ 301 0219 05       		.byte	0x5
+ 302 021a 70       		.byte	0x70
+ 303 021b 32       		.byte	0x32
+ 304 021c 30000000 		.4byte	0x30
+ 305 0220 0E       		.uleb128 0xe
+ 306 0221 16000000 		.4byte	.LASF22
+ 307 0225 05       		.byte	0x5
+ 308 0226 70       		.byte	0x70
+ 309 0227 40       		.byte	0x40
+ 310 0228 24000000 		.4byte	0x24
+ 311 022c 0F       		.uleb128 0xf
+ 312 022d 7000     		.ascii	"p\000"
+ 313 022f 05       		.byte	0x5
+ 314 0230 71       		.byte	0x71
+ 315 0231 0C       		.byte	0xc
+ 316 0232 DF000000 		.4byte	0xdf
+ 317 0236 10       		.uleb128 0x10
+ 318 0237 11000000 		.4byte	.LASF28
+ 319 023b 05       		.byte	0x5
+ 320 023c 71       		.byte	0x71
+ 321 023d 10       		.byte	0x10
+ 322 023e DF000000 		.4byte	0xdf
+ 323 0242 11       		.uleb128 0x11
+ 324 0243 7F000000 		.4byte	.LASF29
+ 325 0247 5C020000 		.4byte	0x25c
+ 326 024b 00       		.byte	0
+ 327 024c 12       		.uleb128 0x12
+ 328 024d AD000000 		.4byte	0xad
+ 329 0251 5C020000 		.4byte	0x25c
+ 330 0255 13       		.uleb128 0x13
+ 331 0256 30000000 		.4byte	0x30
+ 332 025a 14       		.byte	0x14
+ 333 025b 00       		.byte	0
+ 334 025c 05       		.uleb128 0x5
+ 335 025d 4C020000 		.4byte	0x24c
+ 336 0261 14       		.uleb128 0x14
+ 337 0262 48000000 		.4byte	.LASF41
+ 338 0266 05       		.byte	0x5
+ 339 0267 51       		.byte	0x51
+ 340 0268 06       		.byte	0x6
+ 341 0269 86020000 		.4byte	0x286
+ 342 026d 0A       		.uleb128 0xa
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 7
+
+
+ 343 026e FE010000 		.4byte	.LASF31
+ 344 0272 05       		.byte	0x5
+ 345 0273 53       		.byte	0x53
+ 346 0274 12       		.byte	0x12
+ 347 0275 86020000 		.4byte	0x286
+ 348 0279 0A       		.uleb128 0xa
+ 349 027a 57020000 		.4byte	.LASF32
+ 350 027e 05       		.byte	0x5
+ 351 027f 54       		.byte	0x54
+ 352 0280 12       		.byte	0x12
+ 353 0281 86020000 		.4byte	0x286
+ 354 0285 00       		.byte	0
+ 355 0286 12       		.uleb128 0x12
+ 356 0287 8E000000 		.4byte	0x8e
+ 357 028b 91020000 		.4byte	0x291
+ 358 028f 15       		.uleb128 0x15
+ 359 0290 00       		.byte	0
+ 360 0291 16       		.uleb128 0x16
+ 361 0292 06030000 		.4byte	.LASF42
+ 362 0296 06       		.byte	0x6
+ 363 0297 A501     		.2byte	0x1a5
+ 364 0299 14       		.byte	0x14
+ 365 029a A8020000 		.4byte	0x2a8
+ 366 029e 11       		.uleb128 0x11
+ 367 029f 7F000000 		.4byte	.LASF29
+ 368 02a3 B8020000 		.4byte	0x2b8
+ 369 02a7 00       		.byte	0
+ 370 02a8 12       		.uleb128 0x12
+ 371 02a9 AD000000 		.4byte	0xad
+ 372 02ad B8020000 		.4byte	0x2b8
+ 373 02b1 13       		.uleb128 0x13
+ 374 02b2 30000000 		.4byte	0x30
+ 375 02b6 0B       		.byte	0xb
+ 376 02b7 00       		.byte	0
+ 377 02b8 05       		.uleb128 0x5
+ 378 02b9 A8020000 		.4byte	0x2a8
+ 379 02bd 17       		.uleb128 0x17
+ 380 02be 6A020000 		.4byte	.LASF33
+ 381 02c2 06       		.byte	0x6
+ 382 02c3 9701     		.2byte	0x197
+ 383 02c5 14       		.byte	0x14
+ 384 02c6 17       		.uleb128 0x17
+ 385 02c7 73000000 		.4byte	.LASF34
+ 386 02cb 07       		.byte	0x7
+ 387 02cc 3E03     		.2byte	0x33e
+ 388 02ce 1B       		.byte	0x1b
+ 389 02cf 17       		.uleb128 0x17
+ 390 02d0 D3010000 		.4byte	.LASF35
+ 391 02d4 07       		.byte	0x7
+ 392 02d5 2603     		.2byte	0x326
+ 393 02d7 1B       		.byte	0x1b
+ 394 02d8 18       		.uleb128 0x18
+ 395 02d9 3B020000 		.4byte	.LASF43
+ 396 02dd 08       		.byte	0x8
+ 397 02de EB01     		.2byte	0x1eb
+ 398 02e0 1B       		.byte	0x1b
+ 399 02e1 19       		.uleb128 0x19
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 8
+
+
+ 400 02e2 0C020000 		.4byte	.LASF36
+ 401 02e6 08       		.byte	0x8
+ 402 02e7 EB01     		.2byte	0x1eb
+ 403 02e9 32       		.byte	0x32
+ 404 02ea 9A000000 		.4byte	0x9a
+ 405 02ee 00       		.byte	0
+ 406 02ef 00       		.byte	0
+ 407              		.section	.gnu.debuglto_.debug_abbrev,"e",%progbits
+ 408              	.Ldebug_abbrev0:
+ 409 0000 01       		.uleb128 0x1
+ 410 0001 11       		.uleb128 0x11
+ 411 0002 01       		.byte	0x1
+ 412 0003 25       		.uleb128 0x25
+ 413 0004 0E       		.uleb128 0xe
+ 414 0005 13       		.uleb128 0x13
+ 415 0006 0B       		.uleb128 0xb
+ 416 0007 03       		.uleb128 0x3
+ 417 0008 0E       		.uleb128 0xe
+ 418 0009 1B       		.uleb128 0x1b
+ 419 000a 0E       		.uleb128 0xe
+ 420 000b 10       		.uleb128 0x10
+ 421 000c 17       		.uleb128 0x17
+ 422 000d 00       		.byte	0
+ 423 000e 00       		.byte	0
+ 424 000f 02       		.uleb128 0x2
+ 425 0010 24       		.uleb128 0x24
+ 426 0011 00       		.byte	0
+ 427 0012 0B       		.uleb128 0xb
+ 428 0013 0B       		.uleb128 0xb
+ 429 0014 3E       		.uleb128 0x3e
+ 430 0015 0B       		.uleb128 0xb
+ 431 0016 03       		.uleb128 0x3
+ 432 0017 08       		.uleb128 0x8
+ 433 0018 00       		.byte	0
+ 434 0019 00       		.byte	0
+ 435 001a 03       		.uleb128 0x3
+ 436 001b 16       		.uleb128 0x16
+ 437 001c 00       		.byte	0
+ 438 001d 03       		.uleb128 0x3
+ 439 001e 0E       		.uleb128 0xe
+ 440 001f 3A       		.uleb128 0x3a
+ 441 0020 0B       		.uleb128 0xb
+ 442 0021 3B       		.uleb128 0x3b
+ 443 0022 0B       		.uleb128 0xb
+ 444 0023 39       		.uleb128 0x39
+ 445 0024 0B       		.uleb128 0xb
+ 446 0025 49       		.uleb128 0x49
+ 447 0026 13       		.uleb128 0x13
+ 448 0027 00       		.byte	0
+ 449 0028 00       		.byte	0
+ 450 0029 04       		.uleb128 0x4
+ 451 002a 24       		.uleb128 0x24
+ 452 002b 00       		.byte	0
+ 453 002c 0B       		.uleb128 0xb
+ 454 002d 0B       		.uleb128 0xb
+ 455 002e 3E       		.uleb128 0x3e
+ 456 002f 0B       		.uleb128 0xb
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 9
+
+
+ 457 0030 03       		.uleb128 0x3
+ 458 0031 0E       		.uleb128 0xe
+ 459 0032 00       		.byte	0
+ 460 0033 00       		.byte	0
+ 461 0034 05       		.uleb128 0x5
+ 462 0035 26       		.uleb128 0x26
+ 463 0036 00       		.byte	0
+ 464 0037 49       		.uleb128 0x49
+ 465 0038 13       		.uleb128 0x13
+ 466 0039 00       		.byte	0
+ 467 003a 00       		.byte	0
+ 468 003b 06       		.uleb128 0x6
+ 469 003c 0F       		.uleb128 0xf
+ 470 003d 00       		.byte	0
+ 471 003e 0B       		.uleb128 0xb
+ 472 003f 0B       		.uleb128 0xb
+ 473 0040 00       		.byte	0
+ 474 0041 00       		.byte	0
+ 475 0042 07       		.uleb128 0x7
+ 476 0043 13       		.uleb128 0x13
+ 477 0044 01       		.byte	0x1
+ 478 0045 0B       		.uleb128 0xb
+ 479 0046 0B       		.uleb128 0xb
+ 480 0047 3A       		.uleb128 0x3a
+ 481 0048 0B       		.uleb128 0xb
+ 482 0049 3B       		.uleb128 0x3b
+ 483 004a 0B       		.uleb128 0xb
+ 484 004b 39       		.uleb128 0x39
+ 485 004c 0B       		.uleb128 0xb
+ 486 004d 01       		.uleb128 0x1
+ 487 004e 13       		.uleb128 0x13
+ 488 004f 00       		.byte	0
+ 489 0050 00       		.byte	0
+ 490 0051 08       		.uleb128 0x8
+ 491 0052 0D       		.uleb128 0xd
+ 492 0053 00       		.byte	0
+ 493 0054 03       		.uleb128 0x3
+ 494 0055 0E       		.uleb128 0xe
+ 495 0056 3A       		.uleb128 0x3a
+ 496 0057 0B       		.uleb128 0xb
+ 497 0058 3B       		.uleb128 0x3b
+ 498 0059 0B       		.uleb128 0xb
+ 499 005a 39       		.uleb128 0x39
+ 500 005b 0B       		.uleb128 0xb
+ 501 005c 49       		.uleb128 0x49
+ 502 005d 13       		.uleb128 0x13
+ 503 005e 38       		.uleb128 0x38
+ 504 005f 0B       		.uleb128 0xb
+ 505 0060 00       		.byte	0
+ 506 0061 00       		.byte	0
+ 507 0062 09       		.uleb128 0x9
+ 508 0063 0F       		.uleb128 0xf
+ 509 0064 00       		.byte	0
+ 510 0065 0B       		.uleb128 0xb
+ 511 0066 0B       		.uleb128 0xb
+ 512 0067 49       		.uleb128 0x49
+ 513 0068 13       		.uleb128 0x13
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 10
+
+
+ 514 0069 00       		.byte	0
+ 515 006a 00       		.byte	0
+ 516 006b 0A       		.uleb128 0xa
+ 517 006c 34       		.uleb128 0x34
+ 518 006d 00       		.byte	0
+ 519 006e 03       		.uleb128 0x3
+ 520 006f 0E       		.uleb128 0xe
+ 521 0070 3A       		.uleb128 0x3a
+ 522 0071 0B       		.uleb128 0xb
+ 523 0072 3B       		.uleb128 0x3b
+ 524 0073 0B       		.uleb128 0xb
+ 525 0074 39       		.uleb128 0x39
+ 526 0075 0B       		.uleb128 0xb
+ 527 0076 49       		.uleb128 0x49
+ 528 0077 13       		.uleb128 0x13
+ 529 0078 3F       		.uleb128 0x3f
+ 530 0079 19       		.uleb128 0x19
+ 531 007a 3C       		.uleb128 0x3c
+ 532 007b 19       		.uleb128 0x19
+ 533 007c 00       		.byte	0
+ 534 007d 00       		.byte	0
+ 535 007e 0B       		.uleb128 0xb
+ 536 007f 34       		.uleb128 0x34
+ 537 0080 00       		.byte	0
+ 538 0081 47       		.uleb128 0x47
+ 539 0082 13       		.uleb128 0x13
+ 540 0083 3A       		.uleb128 0x3a
+ 541 0084 0B       		.uleb128 0xb
+ 542 0085 3B       		.uleb128 0x3b
+ 543 0086 0B       		.uleb128 0xb
+ 544 0087 39       		.uleb128 0x39
+ 545 0088 0B       		.uleb128 0xb
+ 546 0089 00       		.byte	0
+ 547 008a 00       		.byte	0
+ 548 008b 0C       		.uleb128 0xc
+ 549 008c 2E       		.uleb128 0x2e
+ 550 008d 00       		.byte	0
+ 551 008e 3F       		.uleb128 0x3f
+ 552 008f 19       		.uleb128 0x19
+ 553 0090 03       		.uleb128 0x3
+ 554 0091 0E       		.uleb128 0xe
+ 555 0092 3A       		.uleb128 0x3a
+ 556 0093 0B       		.uleb128 0xb
+ 557 0094 3B       		.uleb128 0x3b
+ 558 0095 0B       		.uleb128 0xb
+ 559 0096 39       		.uleb128 0x39
+ 560 0097 0B       		.uleb128 0xb
+ 561 0098 27       		.uleb128 0x27
+ 562 0099 19       		.uleb128 0x19
+ 563 009a 49       		.uleb128 0x49
+ 564 009b 13       		.uleb128 0x13
+ 565 009c 00       		.byte	0
+ 566 009d 00       		.byte	0
+ 567 009e 0D       		.uleb128 0xd
+ 568 009f 2E       		.uleb128 0x2e
+ 569 00a0 01       		.byte	0x1
+ 570 00a1 3F       		.uleb128 0x3f
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 11
+
+
+ 571 00a2 19       		.uleb128 0x19
+ 572 00a3 03       		.uleb128 0x3
+ 573 00a4 0E       		.uleb128 0xe
+ 574 00a5 3A       		.uleb128 0x3a
+ 575 00a6 0B       		.uleb128 0xb
+ 576 00a7 3B       		.uleb128 0x3b
+ 577 00a8 0B       		.uleb128 0xb
+ 578 00a9 39       		.uleb128 0x39
+ 579 00aa 0B       		.uleb128 0xb
+ 580 00ab 27       		.uleb128 0x27
+ 581 00ac 19       		.uleb128 0x19
+ 582 00ad 49       		.uleb128 0x49
+ 583 00ae 13       		.uleb128 0x13
+ 584 00af 01       		.uleb128 0x1
+ 585 00b0 13       		.uleb128 0x13
+ 586 00b1 00       		.byte	0
+ 587 00b2 00       		.byte	0
+ 588 00b3 0E       		.uleb128 0xe
+ 589 00b4 05       		.uleb128 0x5
+ 590 00b5 00       		.byte	0
+ 591 00b6 03       		.uleb128 0x3
+ 592 00b7 0E       		.uleb128 0xe
+ 593 00b8 3A       		.uleb128 0x3a
+ 594 00b9 0B       		.uleb128 0xb
+ 595 00ba 3B       		.uleb128 0x3b
+ 596 00bb 0B       		.uleb128 0xb
+ 597 00bc 39       		.uleb128 0x39
+ 598 00bd 0B       		.uleb128 0xb
+ 599 00be 49       		.uleb128 0x49
+ 600 00bf 13       		.uleb128 0x13
+ 601 00c0 00       		.byte	0
+ 602 00c1 00       		.byte	0
+ 603 00c2 0F       		.uleb128 0xf
+ 604 00c3 34       		.uleb128 0x34
+ 605 00c4 00       		.byte	0
+ 606 00c5 03       		.uleb128 0x3
+ 607 00c6 08       		.uleb128 0x8
+ 608 00c7 3A       		.uleb128 0x3a
+ 609 00c8 0B       		.uleb128 0xb
+ 610 00c9 3B       		.uleb128 0x3b
+ 611 00ca 0B       		.uleb128 0xb
+ 612 00cb 39       		.uleb128 0x39
+ 613 00cc 0B       		.uleb128 0xb
+ 614 00cd 49       		.uleb128 0x49
+ 615 00ce 13       		.uleb128 0x13
+ 616 00cf 00       		.byte	0
+ 617 00d0 00       		.byte	0
+ 618 00d1 10       		.uleb128 0x10
+ 619 00d2 34       		.uleb128 0x34
+ 620 00d3 00       		.byte	0
+ 621 00d4 03       		.uleb128 0x3
+ 622 00d5 0E       		.uleb128 0xe
+ 623 00d6 3A       		.uleb128 0x3a
+ 624 00d7 0B       		.uleb128 0xb
+ 625 00d8 3B       		.uleb128 0x3b
+ 626 00d9 0B       		.uleb128 0xb
+ 627 00da 39       		.uleb128 0x39
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 12
+
+
+ 628 00db 0B       		.uleb128 0xb
+ 629 00dc 49       		.uleb128 0x49
+ 630 00dd 13       		.uleb128 0x13
+ 631 00de 00       		.byte	0
+ 632 00df 00       		.byte	0
+ 633 00e0 11       		.uleb128 0x11
+ 634 00e1 34       		.uleb128 0x34
+ 635 00e2 00       		.byte	0
+ 636 00e3 03       		.uleb128 0x3
+ 637 00e4 0E       		.uleb128 0xe
+ 638 00e5 49       		.uleb128 0x49
+ 639 00e6 13       		.uleb128 0x13
+ 640 00e7 34       		.uleb128 0x34
+ 641 00e8 19       		.uleb128 0x19
+ 642 00e9 00       		.byte	0
+ 643 00ea 00       		.byte	0
+ 644 00eb 12       		.uleb128 0x12
+ 645 00ec 01       		.uleb128 0x1
+ 646 00ed 01       		.byte	0x1
+ 647 00ee 49       		.uleb128 0x49
+ 648 00ef 13       		.uleb128 0x13
+ 649 00f0 01       		.uleb128 0x1
+ 650 00f1 13       		.uleb128 0x13
+ 651 00f2 00       		.byte	0
+ 652 00f3 00       		.byte	0
+ 653 00f4 13       		.uleb128 0x13
+ 654 00f5 21       		.uleb128 0x21
+ 655 00f6 00       		.byte	0
+ 656 00f7 49       		.uleb128 0x49
+ 657 00f8 13       		.uleb128 0x13
+ 658 00f9 2F       		.uleb128 0x2f
+ 659 00fa 0B       		.uleb128 0xb
+ 660 00fb 00       		.byte	0
+ 661 00fc 00       		.byte	0
+ 662 00fd 14       		.uleb128 0x14
+ 663 00fe 2E       		.uleb128 0x2e
+ 664 00ff 01       		.byte	0x1
+ 665 0100 3F       		.uleb128 0x3f
+ 666 0101 19       		.uleb128 0x19
+ 667 0102 03       		.uleb128 0x3
+ 668 0103 0E       		.uleb128 0xe
+ 669 0104 3A       		.uleb128 0x3a
+ 670 0105 0B       		.uleb128 0xb
+ 671 0106 3B       		.uleb128 0x3b
+ 672 0107 0B       		.uleb128 0xb
+ 673 0108 39       		.uleb128 0x39
+ 674 0109 0B       		.uleb128 0xb
+ 675 010a 27       		.uleb128 0x27
+ 676 010b 19       		.uleb128 0x19
+ 677 010c 01       		.uleb128 0x1
+ 678 010d 13       		.uleb128 0x13
+ 679 010e 00       		.byte	0
+ 680 010f 00       		.byte	0
+ 681 0110 15       		.uleb128 0x15
+ 682 0111 21       		.uleb128 0x21
+ 683 0112 00       		.byte	0
+ 684 0113 00       		.byte	0
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 13
+
+
+ 685 0114 00       		.byte	0
+ 686 0115 16       		.uleb128 0x16
+ 687 0116 2E       		.uleb128 0x2e
+ 688 0117 01       		.byte	0x1
+ 689 0118 03       		.uleb128 0x3
+ 690 0119 0E       		.uleb128 0xe
+ 691 011a 3A       		.uleb128 0x3a
+ 692 011b 0B       		.uleb128 0xb
+ 693 011c 3B       		.uleb128 0x3b
+ 694 011d 05       		.uleb128 0x5
+ 695 011e 39       		.uleb128 0x39
+ 696 011f 0B       		.uleb128 0xb
+ 697 0120 27       		.uleb128 0x27
+ 698 0121 19       		.uleb128 0x19
+ 699 0122 01       		.uleb128 0x1
+ 700 0123 13       		.uleb128 0x13
+ 701 0124 00       		.byte	0
+ 702 0125 00       		.byte	0
+ 703 0126 17       		.uleb128 0x17
+ 704 0127 2E       		.uleb128 0x2e
+ 705 0128 00       		.byte	0
+ 706 0129 03       		.uleb128 0x3
+ 707 012a 0E       		.uleb128 0xe
+ 708 012b 3A       		.uleb128 0x3a
+ 709 012c 0B       		.uleb128 0xb
+ 710 012d 3B       		.uleb128 0x3b
+ 711 012e 05       		.uleb128 0x5
+ 712 012f 39       		.uleb128 0x39
+ 713 0130 0B       		.uleb128 0xb
+ 714 0131 27       		.uleb128 0x27
+ 715 0132 19       		.uleb128 0x19
+ 716 0133 00       		.byte	0
+ 717 0134 00       		.byte	0
+ 718 0135 18       		.uleb128 0x18
+ 719 0136 2E       		.uleb128 0x2e
+ 720 0137 01       		.byte	0x1
+ 721 0138 03       		.uleb128 0x3
+ 722 0139 0E       		.uleb128 0xe
+ 723 013a 3A       		.uleb128 0x3a
+ 724 013b 0B       		.uleb128 0xb
+ 725 013c 3B       		.uleb128 0x3b
+ 726 013d 05       		.uleb128 0x5
+ 727 013e 39       		.uleb128 0x39
+ 728 013f 0B       		.uleb128 0xb
+ 729 0140 27       		.uleb128 0x27
+ 730 0141 19       		.uleb128 0x19
+ 731 0142 00       		.byte	0
+ 732 0143 00       		.byte	0
+ 733 0144 19       		.uleb128 0x19
+ 734 0145 05       		.uleb128 0x5
+ 735 0146 00       		.byte	0
+ 736 0147 03       		.uleb128 0x3
+ 737 0148 0E       		.uleb128 0xe
+ 738 0149 3A       		.uleb128 0x3a
+ 739 014a 0B       		.uleb128 0xb
+ 740 014b 3B       		.uleb128 0x3b
+ 741 014c 05       		.uleb128 0x5
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 14
+
+
+ 742 014d 39       		.uleb128 0x39
+ 743 014e 0B       		.uleb128 0xb
+ 744 014f 49       		.uleb128 0x49
+ 745 0150 13       		.uleb128 0x13
+ 746 0151 00       		.byte	0
+ 747 0152 00       		.byte	0
+ 748 0153 00       		.byte	0
+ 749              		.section	.gnu.debuglto_.debug_line,"e",%progbits
+ 750              	.Ldebug_line0:
+ 751 0000 56020000 		.4byte	.LELT0-.LSLT0
+ 752              	.LSLT0:
+ 753 0004 0400     		.2byte	0x4
+ 754 0006 50020000 		.4byte	.LELTP0-.LASLTP0
+ 755              	.LASLTP0:
+ 756 000a 01       		.byte	0x1
+ 757 000b 01       		.byte	0x1
+ 758 000c 01       		.byte	0x1
+ 759 000d F6       		.byte	0xf6
+ 760 000e F2       		.byte	0xf2
+ 761 000f 0D       		.byte	0xd
+ 762 0010 00       		.byte	0
+ 763 0011 01       		.byte	0x1
+ 764 0012 01       		.byte	0x1
+ 765 0013 01       		.byte	0x1
+ 766 0014 01       		.byte	0x1
+ 767 0015 00       		.byte	0
+ 768 0016 00       		.byte	0
+ 769 0017 00       		.byte	0
+ 770 0018 01       		.byte	0x1
+ 771 0019 00       		.byte	0
+ 772 001a 00       		.byte	0
+ 773 001b 01       		.byte	0x1
+ 774 001c 2E2E2F2E 		.ascii	"../../chibios2111/os/common/ext/ARM/CMSIS/Core/Incl"
+ 774      2E2F6368 
+ 774      6962696F 
+ 774      73323131 
+ 774      312F6F73 
+ 775 004f 756465   		.ascii	"ude"
+ 776 0052 00       		.byte	0
+ 777 0053 2E2E2F2E 		.ascii	"../../chibios2111/os/common/ports/ARMv7-M"
+ 777      2E2F6368 
+ 777      6962696F 
+ 777      73323131 
+ 777      312F6F73 
+ 778 007c 00       		.byte	0
+ 779 007d 2E2E2F2E 		.ascii	"../../chibios2111/os/oslib/include"
+ 779      2E2F6368 
+ 779      6962696F 
+ 779      73323131 
+ 779      312F6F73 
+ 780 009f 00       		.byte	0
+ 781 00a0 2E2E2F2E 		.ascii	"../../chibios2111/os/oslib/src"
+ 781      2E2F6368 
+ 781      6962696F 
+ 781      73323131 
+ 781      312F6F73 
+ 782 00be 00       		.byte	0
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 15
+
+
+ 783 00bf 2E2E2F2E 		.ascii	"../../chibios2111/os/rt/include"
+ 783      2E2F6368 
+ 783      6962696F 
+ 783      73323131 
+ 783      312F6F73 
+ 784 00de 00       		.byte	0
+ 785 00df 633A5C63 		.ascii	"c:\\chibistudio\\tools\\gnu tools arm embedded\\10."
+ 785      68696269 
+ 785      73747564 
+ 785      696F5C74 
+ 785      6F6F6C73 
+ 786 010e 33203230 		.ascii	"3 2021.10\\arm-none-eabi\\include\\machine"
+ 786      32312E31 
+ 786      305C6172 
+ 786      6D2D6E6F 
+ 786      6E652D65 
+ 787 0135 00       		.byte	0
+ 788 0136 633A5C63 		.ascii	"c:\\chibistudio\\tools\\gnu tools arm embedded\\10."
+ 788      68696269 
+ 788      73747564 
+ 788      696F5C74 
+ 788      6F6F6C73 
+ 789 0165 33203230 		.ascii	"3 2021.10\\arm-none-eabi\\include\\sys"
+ 789      32312E31 
+ 789      305C6172 
+ 789      6D2D6E6F 
+ 789      6E652D65 
+ 790 0188 00       		.byte	0
+ 791 0189 633A5C63 		.ascii	"c:\\chibistudio\\tools\\gnu tools arm embedded\\10."
+ 791      68696269 
+ 791      73747564 
+ 791      696F5C74 
+ 791      6F6F6C73 
+ 792 01b8 33203230 		.ascii	"3 2021.10\\lib\\gcc\\arm-none-eabi\\10.3.1\\include"
+ 792      32312E31 
+ 792      305C6C69 
+ 792      625C6763 
+ 792      635C6172 
+ 793 01e6 00       		.byte	0
+ 794 01e7 00       		.byte	0
+ 795 01e8 73746464 		.ascii	"stddef.h\000"
+ 795      65662E68 
+ 795      00
+ 796 01f1 08       		.uleb128 0x8
+ 797 01f2 00       		.uleb128 0
+ 798 01f3 00       		.uleb128 0
+ 799 01f4 5F646566 		.ascii	"_default_types.h\000"
+ 799      61756C74 
+ 799      5F747970 
+ 799      65732E68 
+ 799      00
+ 800 0205 06       		.uleb128 0x6
+ 801 0206 00       		.uleb128 0
+ 802 0207 00       		.uleb128 0
+ 803 0208 5F737464 		.ascii	"_stdint.h\000"
+ 803      696E742E 
+ 803      6800
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 16
+
+
+ 804 0212 07       		.uleb128 0x7
+ 805 0213 00       		.uleb128 0
+ 806 0214 00       		.uleb128 0
+ 807 0215 63686D65 		.ascii	"chmemcore.h\000"
+ 807      6D636F72 
+ 807      652E6800 
+ 808 0221 03       		.uleb128 0x3
+ 809 0222 00       		.uleb128 0
+ 810 0223 00       		.uleb128 0
+ 811 0224 63686D65 		.ascii	"chmemcore.c\000"
+ 811      6D636F72 
+ 811      652E6300 
+ 812 0230 04       		.uleb128 0x4
+ 813 0231 00       		.uleb128 0
+ 814 0232 00       		.uleb128 0
+ 815 0233 63687379 		.ascii	"chsys.h\000"
+ 815      732E6800 
+ 816 023b 05       		.uleb128 0x5
+ 817 023c 00       		.uleb128 0
+ 818 023d 00       		.uleb128 0
+ 819 023e 6368636F 		.ascii	"chcore.h\000"
+ 819      72652E68 
+ 819      00
+ 820 0247 02       		.uleb128 0x2
+ 821 0248 00       		.uleb128 0
+ 822 0249 00       		.uleb128 0
+ 823 024a 636D7369 		.ascii	"cmsis_gcc.h\000"
+ 823      735F6763 
+ 823      632E6800 
+ 824 0256 01       		.uleb128 0x1
+ 825 0257 00       		.uleb128 0
+ 826 0258 00       		.uleb128 0
+ 827 0259 00       		.byte	0
+ 828              	.LELTP0:
+ 829              	.LELT0:
+ 830              		.section	.gnu.debuglto_.debug_str,"eMS",%progbits,1
+ 831              	.LASF5:
+ 832 0000 5F5F7569 		.ascii	"__uint8_t\000"
+ 832      6E74385F 
+ 832      7400
+ 833              	.LASF4:
+ 834 000a 73697A65 		.ascii	"size_t\000"
+ 834      5F7400
+ 835              	.LASF28:
+ 836 0011 6E657874 		.ascii	"next\000"
+ 836      00
+ 837              	.LASF22:
+ 838 0016 6F666673 		.ascii	"offset\000"
+ 838      657400
+ 839              	.LASF38:
+ 840 001d 2E2E2F2E 		.ascii	"../../chibios2111/os/oslib/src/chmemcore.c\000"
+ 840      2E2F6368 
+ 840      6962696F 
+ 840      73323131 
+ 840      312F6F73 
+ 841              	.LASF41:
+ 842 0048 5F5F636F 		.ascii	"__core_init\000"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 17
+
+
+ 842      72655F69 
+ 842      6E697400 
+ 843              	.LASF27:
+ 844 0054 6368436F 		.ascii	"chCoreAllocFromBaseI\000"
+ 844      7265416C 
+ 844      6C6F6346 
+ 844      726F6D42 
+ 844      61736549 
+ 845              	.LASF19:
+ 846 0069 6D656D63 		.ascii	"memcore_t\000"
+ 846      6F72655F 
+ 846      7400
+ 847              	.LASF34:
+ 848 0073 706F7274 		.ascii	"port_unlock\000"
+ 848      5F756E6C 
+ 848      6F636B00 
+ 849              	.LASF29:
+ 850 007f 5F5F6675 		.ascii	"__func__\000"
+ 850      6E635F5F 
+ 850      00
+ 851              	.LASF12:
+ 852 0088 6C6F6E67 		.ascii	"long long unsigned int\000"
+ 852      206C6F6E 
+ 852      6720756E 
+ 852      7369676E 
+ 852      65642069 
+ 853              	.LASF6:
+ 854 009f 756E7369 		.ascii	"unsigned char\000"
+ 854      676E6564 
+ 854      20636861 
+ 854      7200
+ 855              	.LASF37:
+ 856 00ad 474E5520 		.ascii	"GNU C17 10.3.1 20210824 (release) -mcpu=cortex-m4 -"
+ 856      43313720 
+ 856      31302E33 
+ 856      2E312032 
+ 856      30323130 
+ 857 00e0 6D746875 		.ascii	"mthumb -mfloat-abi=hard -mfpu=fpv4-sp-d16 -march=ar"
+ 857      6D62202D 
+ 857      6D666C6F 
+ 857      61742D61 
+ 857      62693D68 
+ 858 0113 6D763765 		.ascii	"mv7e-m+fp -ggdb -O2 -fomit-frame-pointer -falign-fu"
+ 858      2D6D2B66 
+ 858      70202D67 
+ 858      67646220 
+ 858      2D4F3220 
+ 859 0146 6E637469 		.ascii	"nctions=16 -ffunction-sections -fdata-sections -fno"
+ 859      6F6E733D 
+ 859      3136202D 
+ 859      6666756E 
+ 859      6374696F 
+ 860 0179 2D636F6D 		.ascii	"-common -flto\000"
+ 860      6D6F6E20 
+ 860      2D666C74 
+ 860      6F00
+ 861              	.LASF11:
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 18
+
+
+ 862 0187 6C6F6E67 		.ascii	"long unsigned int\000"
+ 862      20756E73 
+ 862      69676E65 
+ 862      6420696E 
+ 862      7400
+ 863              	.LASF8:
+ 864 0199 73686F72 		.ascii	"short unsigned int\000"
+ 864      7420756E 
+ 864      7369676E 
+ 864      65642069 
+ 864      6E7400
+ 865              	.LASF10:
+ 866 01ac 5F5F7569 		.ascii	"__uint32_t\000"
+ 866      6E743332 
+ 866      5F7400
+ 867              	.LASF40:
+ 868 01b7 6368436F 		.ascii	"chCoreGetStatusX\000"
+ 868      72654765 
+ 868      74537461 
+ 868      74757358 
+ 868      00
+ 869              	.LASF30:
+ 870 01c8 63685F6D 		.ascii	"ch_memcore\000"
+ 870      656D636F 
+ 870      726500
+ 871              	.LASF35:
+ 872 01d3 706F7274 		.ascii	"port_lock\000"
+ 872      5F6C6F63 
+ 872      6B00
+ 873              	.LASF0:
+ 874 01dd 756E7369 		.ascii	"unsigned int\000"
+ 874      676E6564 
+ 874      20696E74 
+ 874      00
+ 875              	.LASF15:
+ 876 01ea 63686172 		.ascii	"char\000"
+ 876      00
+ 877              	.LASF13:
+ 878 01ef 75696E74 		.ascii	"uint8_t\000"
+ 878      385F7400 
+ 879              	.LASF18:
+ 880 01f7 746F706D 		.ascii	"topmem\000"
+ 880      656D00
+ 881              	.LASF31:
+ 882 01fe 5F5F6865 		.ascii	"__heap_base__\000"
+ 882      61705F62 
+ 882      6173655F 
+ 882      5F00
+ 883              	.LASF36:
+ 884 020c 62617365 		.ascii	"basePri\000"
+ 884      50726900 
+ 885              	.LASF23:
+ 886 0214 6368436F 		.ascii	"chCoreAllocFromTop\000"
+ 886      7265416C 
+ 886      6C6F6346 
+ 886      726F6D54 
+ 886      6F7000
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 19
+
+
+ 887              	.LASF25:
+ 888 0227 6368436F 		.ascii	"chCoreAllocFromTopI\000"
+ 888      7265416C 
+ 888      6C6F6346 
+ 888      726F6D54 
+ 888      6F704900 
+ 889              	.LASF43:
+ 890 023b 5F5F7365 		.ascii	"__set_BASEPRI\000"
+ 890      745F4241 
+ 890      53455052 
+ 890      4900
+ 891              	.LASF1:
+ 892 0249 6C6F6E67 		.ascii	"long long int\000"
+ 892      206C6F6E 
+ 892      6720696E 
+ 892      7400
+ 893              	.LASF32:
+ 894 0257 5F5F6865 		.ascii	"__heap_end__\000"
+ 894      61705F65 
+ 894      6E645F5F 
+ 894      00
+ 895              	.LASF21:
+ 896 0264 616C6967 		.ascii	"align\000"
+ 896      6E00
+ 897              	.LASF33:
+ 898 026a 63685379 		.ascii	"chSysLock\000"
+ 898      734C6F63 
+ 898      6B00
+ 899              	.LASF7:
+ 900 0274 73686F72 		.ascii	"short int\000"
+ 900      7420696E 
+ 900      7400
+ 901              	.LASF24:
+ 902 027e 6368436F 		.ascii	"chCoreAllocFromBase\000"
+ 902      7265416C 
+ 902      6C6F6346 
+ 902      726F6D42 
+ 902      61736500 
+ 903              	.LASF39:
+ 904 0292 433A5C43 		.ascii	"C:\\ChibiStudio\\workspace2111\\STM32F4-LED-beadand"
+ 904      68696269 
+ 904      53747564 
+ 904      696F5C77 
+ 904      6F726B73 
+ 905 02c2 6F00     		.ascii	"o\000"
+ 906              	.LASF17:
+ 907 02c4 62617365 		.ascii	"basemem\000"
+ 907      6D656D00 
+ 908              	.LASF14:
+ 909 02cc 75696E74 		.ascii	"uint32_t\000"
+ 909      33325F74 
+ 909      00
+ 910              	.LASF9:
+ 911 02d5 6C6F6E67 		.ascii	"long int\000"
+ 911      20696E74 
+ 911      00
+ 912              	.LASF2:
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 20
+
+
+ 913 02de 6C6F6E67 		.ascii	"long double\000"
+ 913      20646F75 
+ 913      626C6500 
+ 914              	.LASF3:
+ 915 02ea 7369676E 		.ascii	"signed char\000"
+ 915      65642063 
+ 915      68617200 
+ 916              	.LASF20:
+ 917 02f6 73697A65 		.ascii	"size\000"
+ 917      00
+ 918              	.LASF16:
+ 919 02fb 5F426F6F 		.ascii	"_Bool\000"
+ 919      6C00
+ 920              	.LASF26:
+ 921 0301 70726576 		.ascii	"prev\000"
+ 921      00
+ 922              	.LASF42:
+ 923 0306 63685379 		.ascii	"chSysUnlock\000"
+ 923      73556E6C 
+ 923      6F636B00 
+ 924              		.text
+ 925              		.section	.gnu.lto_.profile.374956d5,"e",%progbits
+ 926 0000 789C6362 		.ascii	"x\234cb\000\001\000\000\022\000\003"
+ 926      00010000 
+ 926      120003
+ 927              		.text
+ 928              		.section	.gnu.lto_.icf.374956d5,"e",%progbits
+ 929 0000 789CD361 		.ascii	"x\234\323a@\000v\206\377\217\272^\2612.x4\247\213\213"
+ 929      40007686 
+ 929      FF8FBA5E 
+ 929      B1322E78 
+ 929      34A78B8B 
+ 930 0014 E5EC956F 		.ascii	"\345\354\225o\027\230Y\357\316|r\210\231\255\353\310"
+ 930      179859EF 
+ 930      CE7C7288 
+ 930      99ADEBC8 
+ 931 0024 D2158CEC 		.ascii	"\322\025\214\354`\222c\336\363\275GY\031\000\355\177"
+ 931      609263DE 
+ 931      F3BD4759 
+ 931      1900ED7F 
+ 932 0034 152C     		.ascii	"\025,"
+ 933              		.text
+ 934              		.section	.gnu.lto_.ipa_sra.374956d5,"e",%progbits
+ 935 0000 789C4B60 		.ascii	"x\234K`@\0006\006\006F\026f$\001\006fVT.\033\210\313"
+ 935      40003606 
+ 935      06461666 
+ 935      24010666 
+ 935      56542E1B 
+ 936 0016 08C3CCCC 		.ascii	"\010\303\314\314`\012H02100\261\343\223\344``f\000\000"
+ 936      600A4830 
+ 936      32313030 
+ 936      B1E393E4 
+ 936      60606600 
+ 937 002b 39A300BD 		.ascii	"9\243\000\275"
+ 938              		.text
+ 939              		.section	.gnu.lto_.inline.374956d5,"e",%progbits
+ 940 0000 789CD363 		.ascii	"x\234\323cd\200\0036\006\006\326\006 `Jed`b\001\263"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 21
+
+
+ 940      64800336 
+ 940      0606D606 
+ 940      20604A65 
+ 940      64606201 
+ 941 0015 5280A210 		.ascii	"R\200\242\020\006\023\003\023P\011\013\203\300\273\351"
+ 941      06130313 
+ 941      50090B83 
+ 941      C0BBE9
+ 942 0024 774E31A7 		.ascii	"wN1\2471\002\301\022f\220.f\011\240\310+\2464\240\312"
+ 942      3102C112 
+ 942      66902E66 
+ 942      09A0C82B 
+ 942      A634A0CA 
+ 943 0038 46B84A26 		.ascii	"F\270J&\260\246d\240z\240\231p=\314\014@= \013az\231"
+ 943      B0A664A0 
+ 943      7AA09970 
+ 943      3DCC0C40 
+ 943      3D200B61 
+ 944 004e A07C5611 		.ascii	"\240|V\021\240\212U8\315\200\2618\340,\001\260s\271"
+ 944      A08A5538 
+ 944      CD80B138 
+ 944      E02C01B0 
+ 944      73B9
+ 945 0060 809C054C 		.ascii	"\200\234\005L\3518]\313\312\307\300\310\300<\301\017"
+ 945      E9385DCB 
+ 945      CAC7C0C8 
+ 945      C03CC10F 
+ 946 0070 04D94952 		.ascii	"\004\331IR\315\001\226:\000\016\011\260\"ft\325\014"
+ 946      CD01963A 
+ 946      000E09B0 
+ 946      226674D5 
+ 946      0C
+ 947 0081 00A89C43 		.ascii	"\000\250\234CX"
+ 947      58
+ 948              		.text
+ 949              		.section	.gnu.lto_.jmpfuncs.374956d5,"e",%progbits
+ 950 0000 789C3BC2 		.ascii	"x\234;\302\200\000l@\314\302\314\310\310\310^\277\204"
+ 950      80006C40 
+ 950      CCC2CCC8 
+ 950      C8C85EBF 
+ 950      84
+ 951 0011 99118819 		.ascii	"\231\021\210\031@4+\206\010\033X\204\021\310\002b\006"
+ 951      40342B86 
+ 951      081B5884 
+ 951      11C80262 
+ 951      06
+ 952 0022 10CDC652 		.ascii	"\020\315\306R\007\324\313x\200\205\221\001\210\377\003"
+ 952      07D4CB78 
+ 952      80859101 
+ 952      88FF03
+ 953 0031 013F034B 		.ascii	"\001?\003K\035#\246\020\023\272\020;\025\315\342\000"
+ 953      1D23A610 
+ 953      13BA103B 
+ 953      15CDE200 
+ 954 0041 EA0300E2 		.ascii	"\352\003\000\342\3240\233"
+ 954      D4309B
+ 955              		.text
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 22
+
+
+ 956              		.section	.gnu.lto_.pureconst.374956d5,"e",%progbits
+ 957 0000 789C1366 		.ascii	"x\234\023f```c\230\301\3022\203\205u\006\013\333.F\366"
+ 957      60606063 
+ 957      98C1C232 
+ 957      83857506 
+ 957      0BDB2E46 
+ 958 0015 5D8C1C2D 		.ascii	"]\214\034-,\000'C\004\012"
+ 958      2C002743 
+ 958      040A
+ 959              		.text
+ 960              		.section	.gnu.lto_.lto.374956d5,"e",%progbits
+ 961 0000 09000400 		.ascii	"\011\000\004\000\001\000\000\000"
+ 961      01000000 
+ 962              		.text
+ 963              		.section	.gnu.lto___core_init.336.374956d5,"e",%progbits
+ 964 0000 789C6D90 		.ascii	"x\234m\220;K\003Q\020\205\347\354\335Dl\374\005v\251"
+ 964      3B4B0351 
+ 964      1085E7EC 
+ 964      DD446CFC 
+ 964      0576A9
+ 965 0013 444C4CB4 		.ascii	"DLL\264\262\022\342\243\321*\226)L6\013.\032W\262\212"
+ 965      B212E2A3 
+ 965      D12A9629 
+ 965      4C360B2E 
+ 965      1A57B28A 
+ 966 0027 656E42AA 		.ascii	"enB\25241\321\316G\265\312ZY\371@E\243\242X\333h%\242"
+ 966      3431D1CE 
+ 966      47B5CA5A 
+ 966      59F94045 
+ 966      A3A258DB 
+ 967 003e 8D58080A 		.ascii	"\215X\010\012\202\205\240\263\233hB\3602\303\314\341"
+ 967      8285A0B3 
+ 967      9B6842F0 
+ 967      32C3CCE1 
+ 968 004e CECC378C 		.ascii	"\316\3147\214\016\242I\"\012\260C\020*\345\242BR\312"
+ 968      0EA24922 
+ 968      0AB04310 
+ 968      2AE5A242 
+ 968      52CA
+ 969 0060 C13605B9 		.ascii	"\3016\005\271r\261\035\273\360\024(\253 \213e\321\305"
+ 969      72B11DBB 
+ 969      F01428AB 
+ 969      208B65D1 
+ 969      C5
+ 970 0071 F2737375 		.ascii	"\362ssu\373\002\322\251\302\026D\033\354\365\347\377"
+ 970      FB02D2A9 
+ 970      C216441B 
+ 970      ECF5E7FF 
+ 971 0081 553C9576 		.ascii	"U<\225vn|U\371\365]\222\362\362\011\327\001\225\250"
+ 971      6E7C55F9 
+ 971      F55D92F2 
+ 971      F209D701 
+ 971      95A8
+ 972 0093 24DCD152 		.ascii	"$\334\321R\205\254\022-\011\245&r,^ \037o\257\340\305"
+ 972      85AC122D 
+ 972      09A52672 
+ 972      2C5E201F 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 23
+
+
+ 972      6FAFE0C5 
+ 973 00a7 3BBF17EE 		.ascii	";\277\027\356\375\364\212\374J\361CY\023\250\010[\000"
+ 973      FDF48AFC 
+ 973      4AF14359 
+ 973      13A8085B 
+ 973      00
+ 974 00b8 C459010A 		.ascii	"\304Y\001\012\247\016SXl\201l\241`\037\330\003\365\362"
+ 974      A70E5358 
+ 974      6C816CA1 
+ 974      601FD803 
+ 974      F5F2
+ 975 00ca B4E70E5B 		.ascii	"\264\347\016[\010\034`\335\335\242\336\2476\372TG\340"
+ 975      081C60DD 
+ 975      DDA2DEA7 
+ 975      36FA5447 
+ 975      E0
+ 976 00db AFCF8723 		.ascii	"\257\317\207#\340\020T@^J\247\323-<Fm\2257^\245\001"
+ 976      E0105440 
+ 976      5E4AA7D3 
+ 976      2D3C466D 
+ 976      95375EA5 
+ 977 00f0 FF0F79D2 		.ascii	"\377\017y\322\202<e$\250\031\2444\201\316ZA\347\\\373"
+ 977      823C6524 
+ 977      A819A434 
+ 977      81CE5A41 
+ 977      E75CFB
+ 978 0103 8EFC4379 		.ascii	"\216\374Cy\324\273[I\240q\030\242Ht \036\2352\222Fl"
+ 978      D4BB5B49 
+ 978      A07118A2 
+ 978      4874201E 
+ 978      9D329246 
+ 979 0118 7E216598 		.ascii	"~!e\230\361E33m\315%4=\022\016\207\343\261\211\361\276"
+ 979      F1453333 
+ 979      6DCD2534 
+ 979      3D120E87 
+ 979      E3B189F1 
+ 980 012d C8487FCF 		.ascii	"\310H\177\317\330\360PORO\244\022\263)\223\272\203\301"
+ 980      D8F0504F 
+ 980      524FA412 
+ 980      B32993BA 
+ 980      83C1
+ 981 013f 109BE676 		.ascii	"\020\233\346v\231\226[\0272-\266\031#\031\2622\032\177"
+ 981      99965B17 
+ 981      322DB619 
+ 981      2319B232 
+ 981      1A7F
+ 982 0151 A4F5B466 		.ascii	"\244\365\264ff\364\240F?j\363\214k"
+ 982      66F4A046 
+ 982      3F6AF38C 
+ 982      6B
+ 983              		.text
+ 984              		.section	.gnu.lto_chCoreAllocFromBaseI.337.374956d5,"e",%progbits
+ 985 0000 789C7552 		.ascii	"x\234uR_H\223Q\024\277\347\336;\2679\235#\260 \"$\210"
+ 985      5F489351 
+ 985      14BFE7DE 
+ 985      3BB7399D 
+ 985      23B02022 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 24
+
+
+ 986 0016 8870E61A 		.ascii	"\210p\346\032Q=\011VO\365d/\201/\333\334r\244N\234Q"
+ 986      513D0956 
+ 986      4FF5642F 
+ 986      812FDBDC 
+ 986      72A44E9C 
+ 987 002b 44E0B7CD 		.ascii	"D\340\267\315\322\014\324\231I\320\214\030\363_\004"
+ 987      D20CD499 
+ 987      49D08C18 
+ 987      F35F04
+ 988 003a 41F4C7CA 		.ascii	"A\364\307\312\266\331\212\205\276X=D\224\004\366\242"
+ 988      B6D98A85 
+ 988      BE583D44 
+ 988      9404F6A2 
+ 989 004a 06328228 		.ascii	"\0062\202(\302\260s\356\267\206\006\216o\347\373\316"
+ 989      C2B073EE 
+ 989      B786068E 
+ 989      6FE7FBCE 
+ 990 005a EFFCEEEF 		.ascii	"\357\374\356\357\374\273\243\202\261>\306\330i\374C"
+ 990      FCBBA382 
+ 990      B13EC6D8 
+ 990      69FC43
+ 991 0069 11838168 		.ascii	"\021\203\201h\017g\232\246\325\0309\277\034\275\306"
+ 991      0F679AA6 
+ 991      D51839BF 
+ 991      1CBDC6
+ 992 0078 611AA617 		.ascii	"a\032\246\027\372,2\022\265\246\206sN)\020\265(\244"
+ 992      FA2C3212 
+ 992      B5A68673 
+ 992      4E2910B5 
+ 992      28A4
+ 993 008a 338F48B8 		.ascii	"3\217H\270\021\355\311\216;\325!\003\204\012\002\300"
+ 993      11EDC98E 
+ 993      3BD52103 
+ 993      840A02C0 
+ 994 009a 3AB89006 		.ascii	":\270\220\006\350\200\353\"&`@$\004\003\231\377\002"
+ 994      E880EB22 
+ 994      26604024 
+ 994      040399FF 
+ 994      02
+ 995 00ab A8D89BD6 		.ascii	"\250\330\233\326\264_#\267\026\277Bl<-\023\202\263\333"
+ 995      B45F23B7 
+ 995      16BF426C 
+ 995      3C2D1382 
+ 995      B3DB
+ 996 00bd 487804F0 		.ascii	"Hx\004\360\020\260\030\206D\341b{\22047;\251if\226\020"
+ 996      10B01886 
+ 996      44E1627B 
+ 996      9034373B 
+ 996      A9696696 
+ 997 00d2 029EC03A 		.ascii	"\002\236\300:\016\002\276n\022\024\227t\336r\236'\341"
+ 997      0E02BE6E 
+ 997      12149774 
+ 997      DE729E27 
+ 997      E1
+ 998 00e3 E9469EF4 		.ascii	"\351F\236\364\015*^\030tbw\244K\263I\022|\376\277\340"
+ 998      0D2A5E18 
+ 998      746277A4 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 25
+
+
+ 998      4BB34912 
+ 998      7CFEBFE0 
+ 999 00f7 1DA9A7BE 		.ascii	"\035\251\247\276\012\364\332\215\354\334R\244\307\332"
+ 999      0AF4DA8D 
+ 999      ECDC52A4 
+ 999      C7DA
+ 1000 0105 1F322584 		.ascii	"\0372%\204\001^\300\206\032}\217\225lo\201;\027\243"
+ 1000      015EC086 
+ 1000      1A7D8F95 
+ 1000      6C6F813B 
+ 1000      17A3
+ 1001 0117 122A889A 		.ascii	"\022*\210\232\372\217zO\342x\323\000I\240>i\334\214"
+ 1001      FA8F7A4F 
+ 1001      E278D300 
+ 1001      49A03E69 
+ 1001      DC8C
+ 1002 0129 711DB8FF 		.ascii	"q\035\270\377\316\220\326V\327\3724-\273\363ffl\020"
+ 1002      CE90D656 
+ 1002      D7FA342D 
+ 1002      BBF36666 
+ 1002      6C10
+ 1003 013b B6005139 		.ascii	"\266\000Q9\300$\240F\022$\226\306\215\000S`\002x\006"
+ 1003      C024A046 
+ 1003      122496C6 
+ 1003      8D005360 
+ 1003      027806
+ 1004 014e D4A3A198 		.ascii	"\324\243\241\230\214\205\232+!SJ\306J\246\214\214\215"
+ 1004      8C859A2B 
+ 1004      21534AC6 
+ 1004      4AA68C8C 
+ 1004      8D
+ 1005 015f A2B85AC1 		.ascii	"\242\270Z\301\326\360'@K3\326/\270\356\204\320Y\006"
+ 1005      D6F02740 
+ 1005      4B33D62F 
+ 1005      B8EE84D0 
+ 1005      5906
+ 1006 0171 6DE17DD6 		.ascii	"m\341}\326\214\373U\237\037\262[\325\373cV\371\273\012"
+ 1006      8CFB559F 
+ 1006      1FB25BD5 
+ 1006      FB6356F9 
+ 1006      BB0A
+ 1007 0183 66E1B391 		.ascii	"f\341\263\221\255@xj\242<.\314\371\345\025\251~;\201"
+ 1007      AD40786A 
+ 1007      A23C2ECC 
+ 1007      F9E515A9 
+ 1007      7E3B81
+ 1008 0196 E3E7B850 		.ascii	"\343\347\270P\363\032\005Lh\204\014\300K`\373q\377j"
+ 1008      F31A054C 
+ 1008      68840CC0 
+ 1008      4B60FB71 
+ 1008      FF6A
+ 1009 01a8 5CAF6058 		.ascii	"\\\257`X\265\272\002\221\007W .\212Q#.\224\340j\027"
+ 1009      B5BA0291 
+ 1009      0757202E 
+ 1009      8A51232E 
+ 1009      94E06A17 
+ 1010 01bc FA168428 		.ascii	"\372\026\204(\030\243`I\\\230\020*\370\245\010Q6\011"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 26
+
+
+ 1010      18A36049 
+ 1010      5C98102A 
+ 1010      F8A50851 
+ 1010      3609
+ 1011 01ce 5475191D 		.ascii	"Tu\031\035\312\021nE\036\221\206H\241L\361\254\272b"
+ 1011      CA116E45 
+ 1011      1E918648 
+ 1011      A14CF1AC 
+ 1011      BA62
+ 1012 01e0 655C1084 		.ascii	"e\\\020\204e\207+p~\350\251\016\276`O\252\202\327\010"
+ 1012      65872B70 
+ 1012      7EE8A90E 
+ 1012      BE604FAA 
+ 1012      82D708
+ 1013 01f3 09C5E13A 		.ascii	"\011\305\341:'I\200\342\374P\234\360\324\322\216\270"
+ 1013      274980E2 
+ 1013      FC509CF0 
+ 1013      D4D28EB8 
+ 1014 0203 B06DD25C 		.ascii	"\260m\322\\vcso\2609Z\355\022t\316g\266+e\0335\213s"
+ 1014      7663736F 
+ 1014      B0395AED 
+ 1014      1274CE67 
+ 1014      B62B651B 
+ 1015 021a 163FBF85 		.ascii	"\026?\277\205\306\324\234\001\243\2372w\271\012\233"
+ 1015      C6D49C01 
+ 1015      A39F3277 
+ 1015      B90A9B
+ 1016 0229 F361B932 		.ascii	"\363a\2712\222\232\347\2055\374\321s\017Ml\333$\361"
+ 1016      929AE785 
+ 1016      35FCD173 
+ 1016      0F4D6CDB 
+ 1016      24F1
+ 1017 023b 4C21F1A2 		.ascii	"L!\361\242\2252\317\352c\375W{t\006\224\254\001\011"
+ 1017      9532CFEA 
+ 1017      63FD577B 
+ 1017      740694AC 
+ 1017      0109
+ 1018 024d 9A54B2DF 		.ascii	"\232T\262\337!\\\203q\274\313\3547H\260\213d*g\302]"
+ 1018      215C8371 
+ 1018      BCCBEC37 
+ 1018      48B08B64 
+ 1018      2A67C25D 
+ 1019 0261 63F3B2F7 		.ascii	"c\363\262\367m#\330y2\325\212\267\003\364#t;\030s\324"
+ 1019      6D23D879 
+ 1019      32D58AB7 
+ 1019      03F42374 
+ 1019      3B1873D4 
+ 1020 0275 1EA9AF6D 		.ascii	"\036\251\257m\364\273\375u\355\347\032\374\201\372\363"
+ 1020      F4BBFD75 
+ 1020      EDE71AFC 
+ 1020      81FAF3
+ 1021 0284 81B6B3C1 		.ascii	"\201\266\263\301V\227\307\353\250\256\256\256\257;u"
+ 1021      5697C7EB 
+ 1021      A8AEAEAE 
+ 1021      AF3B75
+ 1022 0293 F280E3B8 		.ascii	"\362\200\343\270\263\362\304\261\243\225n\257\253\301"
+ 1022      B3F2C4B1 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 27
+
+
+ 1022      A3956EAF 
+ 1022      ABC1
+ 1023 02a1 D5D21060 		.ascii	"\325\322\020`\373\354\366*|<t*\020$^U \210O\223\337"
+ 1023      FBECF62A 
+ 1023      7C3C742A 
+ 1023      10245E55 
+ 1023      20884F93 
+ 1024 02b6 5D156CF3 		.ascii	"]\025l\363`\240\331\333\354\011\264y\355\036&\203\376"
+ 1024      60A0D9DB 
+ 1024      EC09B479 
+ 1024      ED1E2683 
+ 1024      FE
+ 1025 02c7 8BDEF275 		.ascii	"\213\336\362u\210\335\351p;\017\037<\344`\006W\223\377"
+ 1025      88DDE970 
+ 1025      3B0F1F3C 
+ 1025      E4600657 
+ 1025      93FF
+ 1026 02d9 4C4B51C0 		.ascii	"LKQ\300\347\013z\333e\213\367B;\264\376\005\"\270\\"
+ 1026      E70B7ADB 
+ 1026      658BF742 
+ 1026      3BB4FE05 
+ 1026      22B85C
+ 1027 02ec AF       		.ascii	"\257"
+ 1028              		.text
+ 1029              		.section	.gnu.lto_chCoreAllocFromTopI.338.374956d5,"e",%progbits
+ 1030 0000 789C7552 		.ascii	"x\234uR]HSa\030\376\236\363\235\271\351tJ\240\027\321"
+ 1030      5D485361 
+ 1030      18FE9EF3 
+ 1030      9DB9E974 
+ 1030      4AA017D1 
+ 1031 0014 85041115 		.ascii	"\205\004\021\025\316\\#\252+\301\352\252\256\354&\360"
+ 1031      CE5C23AA 
+ 1031      2BC1EAAA 
+ 1031      AEEC26F0 
+ 1032 0024 669B5B8E 		.ascii	"f\233[\216\324\215\315\012\"\360lj\221AsJB\244\006c"
+ 1032      D48DCD0A 
+ 1032      22F06C6A 
+ 1032      9141734A 
+ 1032      42A40663 
+ 1033 0038 96661444 		.ascii	"\226f\024D\241\225\351l\375\320\"\225 D\304.\004\241"
+ 1033      A195E96C 
+ 1033      FDD02295 
+ 1033      2044C42E 
+ 1033      04A1
+ 1034 004a 15C8EAC6 		.ascii	"\025\310\352\306\210`\275\337w\326P\301q\366\235\357"
+ 1034      8860BDDF 
+ 1034      77D650C1 
+ 1034      71F69DEF 
+ 1035 005a 7DDEE77D 		.ascii	"}\336\347}\336\277s\2333\026a\214\235\245?\012\030z"
+ 1035      DEBF739B 
+ 1035      3316618C 
+ 1035      9DA53F0A 
+ 1035      187A
+ 1036 006c A3DD0AD3 		.ascii	"\243\335\012\3234\255\326\250(]\321\033\012f0\263\022"
+ 1036      34ADD6A8 
+ 1036      285DD11B 
+ 1036      0A6630B3 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 28
+
+
+ 1036      12
+ 1037 007d 31AB1D51 		.ascii	"1\253\035Q\313\364`\306\256rB\315\022\351\314!*nE\273"
+ 1037      CBF460C6 
+ 1037      AE7242CD 
+ 1037      12E9CC21 
+ 1037      2A6E45BB 
+ 1038 0091 E71EDA65 		.ascii	"\347\036\332e\220\001\241\274\000X\273\302U\003\332"
+ 1038      9001A1BC 
+ 1038      0058BBC2 
+ 1038      5503DA
+ 1039 00a0 D1C70738 		.ascii	"\321\307\0078zy\2343\250\271\033P\271/\241i\277\207"
+ 1039      7A799C33 
+ 1039      A8B91B50 
+ 1039      B92FA169 
+ 1039      BF87
+ 1040 00b2 EF8CAE62 		.ascii	"\357\214\256b`$\241\306\271\302\206\210\360\014x\012"
+ 1040      6024A1C6 
+ 1040      B9C28688 
+ 1040      F00C780A 
+ 1041 00c2 2A861191 		.ascii	"*\206\021\221;\330^\"\315\247&4\255\220\3059\30786p"
+ 1041      3BD85E22 
+ 1041      CDA72634 
+ 1041      AD90C539 
+ 1041      C7383670 
+ 1042 00d6 08F0DC15 		.ascii	"\010\360\334\025\322\374\212\316K\347x*\236o\346\251"
+ 1042      D2FC8ACE 
+ 1042      4BE7782A 
+ 1042      9E6FE6A9 
+ 1043 00e6 9E31C90B 		.ascii	"\2361\311\013C'f\363\202/\267\012\216s=\365u\210\327"
+ 1043      432766F3 
+ 1043      822FB70A 
+ 1043      8E733DF5 
+ 1043      7588D7
+ 1044 00f9 1E62671E 		.ascii	"\036bg\036tu[zB\24687\340\0256\325\350\371$eo\346\271"
+ 1044      74755B7A 
+ 1044      42A63837 
+ 1044      E01536D5 
+ 1044      E8F92465 
+ 1045 0110 F30342B9 		.ascii	"\363\003B\271RP\247\267P\223\234\306\233\000\246 \372"
+ 1045      5250A7B7 
+ 1045      50939CC6 
+ 1045      9B00A620 
+ 1045      FA
+ 1046 0121 14E3664C 		.ascii	"\024\343fL\321\201\307\237\015\011\355o6\242is\373#"
+ 1046      D181C79F 
+ 1046      0D09ED6F 
+ 1046      36A26973 
+ 1046      FB23
+ 1047 0133 C9B17EEC 		.ascii	"\311\261~\354\200\240*\300$Hc\012*\225\246\030\201\011"
+ 1047      80A02AC0 
+ 1047      2448630A 
+ 1047      2A95A618 
+ 1047      8109
+ 1048 0145 98801710 		.ascii	"\230\200\027\020\245\033\212\350`fq+\026\035\226\210"
+ 1048      A51B8AE8 
+ 1048      6066712B 
+ 1048      161D9688 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 29
+
+
+ 1049 0155 C3228E52 		.ascii	"\303\"\216R\341(\023\016Z-gY\372qh\011\306z\270\242"
+ 1049      E128130E 
+ 1049      5A2D6759 
+ 1049      FA716809 
+ 1049      C67AB8A2 
+ 1050 0169 1B2132BE 		.ascii	"\033!2\276C[\371\222*\244\375\312\353b\252B\276\227"
+ 1050      435BF992 
+ 1050      2AA4FDCA 
+ 1050      EB62AA42 
+ 1050      BE97
+ 1051 017b 52D2DE9D 		.ascii	"R\322\336\235?V\276\026\2615\204'G\313c\2740\267\274"
+ 1051      3F56BE16 
+ 1051      B1358427 
+ 1051      47CB63BC 
+ 1051      30B7BC
+ 1052 018e 02D96F27 		.ascii	"\002\331o'\024\272\216\350\363\272\007JhD\022x\015v"
+ 1052      14BA8EE8 
+ 1052      F3BA074A 
+ 1052      68441278 
+ 1052      0D76
+ 1053 01a0 90F62FC7 		.ascii	"\220\366/\307\365\006\203\262U\022\310\\E\214\027\305"
+ 1053      F50683B2 
+ 1053      5512C85C 
+ 1053      458C17C5 
+ 1054 01b0 B8918C8E 		.ascii	"\270\221\214\216'\3020\223 A\302\371\367\032\331\305"
+ 1054      27C23093 
+ 1054      2041C2F9 
+ 1054      F71AD9C5 
+ 1055 01c0 04E59925 		.ascii	"\004\345\231%1n\022\314~\341\261Hg\211\316\254\212q"
+ 1055      316E12CC 
+ 1055      7EE1B148 
+ 1055      6789CEAC 
+ 1055      8A71
+ 1056 01d2 01516DE1 		.ascii	"\001Qm\341J\032\022Y\262\314\237T\270\014^%\2504F_\223"
+ 1056      4A1A1259 
+ 1056      B2CC9F54 
+ 1056      B80C5E25 
+ 1056      A834465F 
+ 1057 01e7 CCF3962C 		.ascii	"\314\363\226,.#J\365\210)\001\310\210u=b2\275+\306\313"
+ 1057      2E234AF5 
+ 1057      882901C8 
+ 1057      88753D62 
+ 1057      32BD2BC6 
+ 1058 01fc B6E9E7DD 		.ascii	"\266\351\347\335\346~\336S?b\233it.%wJ\3452\321\037"
+ 1058      E67EDE53 
+ 1058      3F629B69 
+ 1058      742E2577 
+ 1058      4AE532D1 
+ 1059 0211 8D96AFFF 		.ascii	"\215\226\257\377\010\335\227\243\005y\227\223\217\024"
+ 1059      08DD97A3 
+ 1059      05799793 
+ 1059      8F14
+ 1060 021f E92ECCB9 		.ascii	"\351.\314\271\325\265\341\351e%?\371\254\236\273?]\261"
+ 1060      D5B5E1E9 
+ 1060      65253FF9 
+ 1060      AC9EBB3F 
+ 1060      5DB1
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 30
+
+
+ 1061 0231 4DE20FF9 		.ascii	"M\342\017\371\304\337,\"sJ\237\344\377\332\373>B\312"
+ 1061      C4DF2C22 
+ 1061      734A9FE4 
+ 1061      FFDAFB3E 
+ 1061      42CA
+ 1062 0243 1A88A0A9 		.ascii	"\032\210\240\251R\366\027\302\265\344W\011\377\003\025"
+ 1062      52F617C2 
+ 1062      B5E45709 
+ 1062      FF0315
+ 1063 0252 563EBB90 		.ascii	"V>\273\2201\321z\251yuh\261\011Vev\301O\037\004\364"
+ 1063      31D17AA9 
+ 1063      797568B1 
+ 1063      09566576 
+ 1063      C14F1F04 
+ 1064 0267 10F14130 		.ascii	"\020\361A0f\253;\326P\327\344uz\353\333.4z}\015\227"
+ 1064      66AB3BD6 
+ 1064      50D7E475 
+ 1064      7AEBDB2E 
+ 1064      347A7D0D 
+ 1065 027c 7C81F341 		.ascii	"|\201\363A\277\303\345\266\325\324\3244\324\2379}\310"
+ 1065      BFC3E5B6 
+ 1065      D5D4D434 
+ 1065      D49F397D 
+ 1065      C8
+ 1066 028d 76D25E75 		.ascii	"v\322^u\352\304\361*\247\333\321\350hm\364\261\003V"
+ 1066      EAC4F12A 
+ 1066      A7DBD1E8 
+ 1066      686DF4B1 
+ 1066      0356
+ 1067 029f 6B353D2E 		.ascii	"k5=.\021\345\013\012^\265/HO\263\327Y\035\014\270\310"
+ 1067      11E50B0A 
+ 1067      5EB52F48 
+ 1067      4FB3D759 
+ 1067      1D0CB8C8 
+ 1068 02b3 D1E26E71 		.ascii	"\321\342nq\371\002n\253\213\251A\357ew\371\006\304j"
+ 1068      F9026EAB 
+ 1068      8BA941EF 
+ 1068      6577F906 
+ 1068      C46A
+ 1069 02c5 B739ED47 		.ascii	"\2679\355G\017\037\2611\203\243\331{\256\265\300\347"
+ 1069      0F1FB131 
+ 1069      83A3D97B 
+ 1069      AEB5C0E7 
+ 1070 02d5 F104DD6D 		.ascii	"\361\004\335m\252?\340\276\010\377?\231\202Y\260"
+ 1070      AA3FE0BE 
+ 1070      08FF3F99 
+ 1070      8259B0
+ 1071              		.text
+ 1072              		.section	.gnu.lto_chCoreAllocFromBase.339.374956d5,"e",%progbits
+ 1073 0000 789C8D54 		.ascii	"x\234\215TmhSW\030~\337{n\322\006\231\012\303\015\024"
+ 1073      6D685357 
+ 1073      187EDF7B 
+ 1073      6ED20699 
+ 1073      0AC30D14 
+ 1074 0014 A40ADD14 		.ascii	"\244\012\335\024mn\033\2739\375\345\210\033\010\006"
+ 1074      6D6E1BBB 
+ 1074      39FDE588 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 31
+
+
+ 1074      1B0806
+ 1075 0023 C5EC6761 		.ascii	"\305\354ga$\2677\366b\323[\356\215n\016\301k\324\202"
+ 1075      24B737F6 
+ 1075      62D35BEE 
+ 1075      8D6E0EC1 
+ 1075      6BD482
+ 1076 0036 EE87B595 		.ascii	"\356\207\265\2259l\254\265D\330?\031DW\265\255\231\265"
+ 1076      396CACB5 
+ 1076      44D83F19 
+ 1076      4457B5AD 
+ 1076      99B5
+ 1077 0048 DA0FB54E 		.ascii	"\332\017\265N\004\245\335V\255\370\303\272\322\332h"
+ 1077      04A5DD56 
+ 1077      ADF8C3BA 
+ 1077      D2DA68
+ 1078 0057 1744D4F7 		.ascii	"\027D\324\367\234\033\3238d\010\227\234s\236\363\234"
+ 1078      9C1BD338 
+ 1078      6408979C 
+ 1078      739EF39C 
+ 1079 0067 F779DEE7 		.ascii	"\367y\336\347\034\262X\006\330\204\000\237\000\0002"
+ 1079      1CB25806 
+ 1079      D884009F 
+ 1079      000032
+ 1080 0076 C0A6C307 		.ascii	"\300\246\303\007%\260m{]\221\204{\016\037\034:\235\222"
+ 1080      25B06D7B 
+ 1080      5D91847B 
+ 1080      0E1F1C3A 
+ 1080      9D92
+ 1081 0088 F1220A00 		.ascii	"\361\"\012\000a\267\204\273\261\231%\0306\261$\221\345"
+ 1081      61B784BB 
+ 1081      B1992518 
+ 1081      36B12491 
+ 1081      E5
+ 1082 0099 DC0CB164 		.ascii	"\334\014\261dy\332\266\263\247Z\306\037b\342\227\264"
+ 1082      79DAB6B3 
+ 1082      A75AC61F 
+ 1082      62E297B4 
+ 1083 00a9 9C6412B4 		.ascii	"\234d\022\264\022\341\014b\212\212\003\020\221\205\340"
+ 1083      12E10C62 
+ 1083      8A8A0310 
+ 1083      9185E0
+ 1084 00b8 5322DD1C 		.ascii	"S\"\335\034\350\260m\017$\031\303\337\260\200C@\344"
+ 1084      E8B06D0F 
+ 1084      2419C3DF 
+ 1084      B0804340 
+ 1084      E4
+ 1085 00c9 9EC479BB 		.ascii	"\236\304y\273\034\336\243\034O\306so\363\344\310?\202"
+ 1085      1CDEA31C 
+ 1085      4FC6736F 
+ 1085      F3E4C83F 
+ 1085      82
+ 1086 00da 174787F8 		.ascii	"\027G\207\370*_\360\302\177\013f%G\372\000\362\241\224"
+ 1086      2A5FF0C2 
+ 1086      7F0B6625 
+ 1086      47FA00F2 
+ 1086      A194
+ 1087 00ec D8538F4F 		.ascii	"\330S\217O5\314m\334SL\016\261\013\337\362\030\331\307"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 32
+
+
+ 1087      35CC6DDC 
+ 1087      534C0EB1 
+ 1087      0BDFF218 
+ 1087      D9C7
+ 1088 00fe DC80DDC8 		.ascii	"\334\200\335\310\235\003p\0117\320\0341-N\273)\204\354"
+ 1088      9D037009 
+ 1088      37D01C31 
+ 1088      2D4EBB29 
+ 1088      84EC
+ 1089 0110 8C0F288E 		.ascii	"\214\017(\216Vj/\207$Zz\377\244S\277\023\306\204TJ\220"
+ 1089      566A2F87 
+ 1089      245A7AFF 
+ 1089      A453BF13 
+ 1089      C684544A 
+ 1090 0125 B9B16CF6 		.ascii	"\271\261l\366\307\221\241\205\011\233\307\341\302\036"
+ 1090      C791A185 
+ 1090      099BC7E1 
+ 1090      C21E
+ 1091 0133 E4A51C31 		.ascii	"\344\245\0341\274\214\004E\356\273r\246\262\215M7\316"
+ 1091      BC8C0445 
+ 1091      EEBB72A6 
+ 1091      B28D4D37 
+ 1091      CE
+ 1092 0144 ADECD96B 		.ascii	"\255\354\331k\367\331y.\314r\235\374\270Z\307d\302\215"
+ 1092      F7D9792E 
+ 1092      CC729DFC 
+ 1092      B85AC764 
+ 1092      C28D
+ 1093 0156 BD045EE2 		.ascii	"\275\004^\342\325\200\374\341\225B\177\211\211\316\217"
+ 1093      D580FCE1 
+ 1093      95427F89 
+ 1093      89CE8F
+ 1094 0165 1D83F2AC 		.ascii	"\035\203\362\254\301\375\317\310`\037a.\230\325{\371"
+ 1094      C1FDCFC8 
+ 1094      601F612E 
+ 1094      98D57BF9 
+ 1095 0175 5E7AD9CB 		.ascii	"^z\331\313\307\3358@`\177^oP\350\021\007)\252\323\267"
+ 1095      C7DD3840 
+ 1095      607F5E6F 
+ 1095      50E81107 
+ 1095      29AAD3B7 
+ 1096 0189 5C69FBC5 		.ascii	"\\i\373\305\253Cv\372\316\007\343\017\037L=/\365H\210"
+ 1096      AB4376FA 
+ 1096      CE07E30F 
+ 1096      1F4C3D2F 
+ 1096      F54888
+ 1097 019c 1D489D9E 		.ascii	"\035H\235\236G\031\261\023\235D\341\020\343\217\312"
+ 1097      4719B113 
+ 1097      9D44E110 
+ 1097      E38FCA
+ 1098 01ab 96D14E03 		.ascii	"\226\321N\00342\311Y\354\245\3058\332cw\006Q\214\303"
+ 1098      3432C959 
+ 1098      ECA5C538 
+ 1098      DA637706 
+ 1098      518CC3
+ 1099 01be 73F89099 		.ascii	"s\370\220\2318\362\367\261\237\2202\025`f\330#X\231"
+ 1099      38F2F7B1 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 33
+
+
+ 1099      9F903215 
+ 1099      6066D823 
+ 1099      5899
+ 1100 01d0 93C944E6 		.ascii	"\223\311D\346\356\207\324\272\200\2732?#\307\343%\024"
+ 1100      EE87D4BA 
+ 1100      80BB323F 
+ 1100      23C7E325 
+ 1100      14
+ 1101 01e1 087F842E 		.ascii	"\010\177\204.,\027\264'G\317\216\036G\312E\320.\214"
+ 1101      2C17B427 
+ 1101      47CF8E1E 
+ 1101      47CA45D0 
+ 1101      2E8C
+ 1102 01f3 7AF02AC2 		.ascii	"z\360*\302$\306\227r\327)~\255Kz\245\006z\000n\232\312"
+ 1102      24C69772 
+ 1102      D7297EAD 
+ 1102      4B7AA506 
+ 1102      7A006E9A 
+ 1103 0208 FCD9DF40 		.ascii	"\374\331\337@\240\021\207\020\257\213$\227\364\211\375"
+ 1103      A0118710 
+ 1103      AF8B2497 
+ 1103      F489FD
+ 1104 0217 22B1F987 		.ascii	"\"\261\371\207\2432\325\226\354\314\024\003\017\237"
+ 1104      A332D596 
+ 1104      ECCC1403 
+ 1104      0F9F
+ 1105 0225 D79D9E38 		.ascii	"\327\235\2368\362t\270T(\374;\374\221@\316<\370k#E\017"
+ 1105      F274B854 
+ 1105      28FC3BFC 
+ 1105      9140CE3C 
+ 1105      F86B2345 
+ 1106 023a 53D8D036 		.ascii	"S\330\3206\257\235\271\367\241\224d\305\255\364\246"
+ 1106      AF9DB9F7 
+ 1106      A19464C5 
+ 1106      ADF4A6
+ 1107 0249 A09D49ED 		.ascii	"\240\235I\355\214\2653\012\333\343X\356Fb\210\343\243"
+ 1107      8CB5330A 
+ 1107      DBE358EE 
+ 1107      466288E3 
+ 1107      A3
+ 1108 025a 4EEFD4F4 		.ascii	"N\357\324\364\261\026j\272\317\261}b\344\250#4\366k"
+ 1108      B1166ABA 
+ 1108      CFB17D62 
+ 1108      E4A82334 
+ 1108      F66B
+ 1109 026c 8B23D335 		.ascii	"\213#\3235\"v\226\346\177\306n/\312\305\362\202\307"
+ 1109      227696E6 
+ 1109      7FC66E2F 
+ 1109      CAC5F282 
+ 1109      C7
+ 1110 027d D2EF1C6C 		.ascii	"\322\357\034l\236\311\3072\220\213\005\012c\031\234"
+ 1110      9EC9C732 
+ 1110      908B050A 
+ 1110      63199C
+ 1111 028c 8DE55A61 		.ascii	"\215\345Za,\271\000n\213(\012\273n\232\241\256\007r"
+ 1111      2CB9006E 
+ 1111      8B280ABB 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 34
+
+
+ 1111      6E9AA1AE 
+ 1111      0772
+ 1112 029e 5DA79A47 		.ascii	"]\247\232G\371\337\001Lc\274\3553\336\001\360\253E\347"
+ 1112      F9DF014C 
+ 1112      63BCED33 
+ 1112      DE01F0AB 
+ 1112      45E7
+ 1113 02b0 36E369BE 		.ascii	"6\343i\276\364\371\327V\371k\364\260\036\214m\257\326"
+ 1113      F4F9D756 
+ 1113      F96BF4B0 
+ 1113      1E8C6DAF 
+ 1113      D6
+ 1114 02c1 8DAAEF0C 		.ascii	"\215\252\357\014s\233U\037R5_EEEU\360\233\300*\337\327"
+ 1114      739B551F 
+ 1114      52355F45 
+ 1114      454555F0 
+ 1114      9BC02ADF 
+ 1115 02d6 95651BBF 		.ascii	"\225e\033\277Z_\026\326B\325\241\272j\003Vx\275\012"
+ 1115      5A5F16D6 
+ 1115      42D5A1BA 
+ 1115      6A035678 
+ 1115      BD0A
+ 1116 02e8 7D2A3F65 		.ascii	"}*?eX\234\247\030\026}\265zX\261L\2256\242ZT5L\315\253"
+ 1116      589CA718 
+ 1116      167DB57A 
+ 1116      58B14C95 
+ 1116      36A25A54 
+ 1117 0300 826CE93F 		.ascii	"\202l\351?h\013\012\020o\245/\\\271\346\363/|\340\012"
+ 1117      680B0A10 
+ 1117      6FA52F5C 
+ 1117      B9E6F32F 
+ 1117      7CE00A
+ 1118 0313 D5EA5BEB 		.ascii	"\325\352[\353\334F$bi1\254_\366\316\252fL\321\353\324"
+ 1118      DC462462 
+ 1118      6931AC5F 
+ 1118      F6CEAA66 
+ 1118      4CD1EBD4 
+ 1119 0327 DAEDD51A 		.ascii	"\332\355\325\032\355X;-o\015\024\205C\226\266\331\324"
+ 1119      ED583B2D 
+ 1119      6F0D1485 
+ 1119      4396B6D9 
+ 1119      D4
+ 1120 0338 FDEF3CA0 		.ascii	"\375\357<\240\032\321\250Q\247h\337\307\224/\267\004"
+ 1120      1AD1A851 
+ 1120      A768DFC7 
+ 1120      942FB704 
+ 1121 0348 147F20B8 		.ascii	"\024\177 \270!\250\370IZ\331\360\246N\324\322\255o\267"
+ 1121      21A8F849 
+ 1121      5AD9F0A6 
+ 1121      4ED4D2AD 
+ 1121      6FB7
+ 1122 035a AA2AD55A 		.ascii	"\252*\325Z\365\1775\352\0153f\361*;V\227\005\210#\032"
+ 1122      F57F35EA 
+ 1122      0D3366F1 
+ 1122      2A3B5697 
+ 1122      0588231A 
+ 1123 036e A881F981 		.ascii	"\250\201\371\201\340\226\022\356\241\336\324W\226\224"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 35
+
+
+ 1123      E09612EE 
+ 1123      A1DED457 
+ 1123      9694
+ 1124 037c 96836442 		.ascii	"\226\203dB\021\365g\230;\3415\337\246\314L"
+ 1124      11F56798 
+ 1124      3BE135DF 
+ 1124      A6CC4C
+ 1125              		.text
+ 1126              		.section	.gnu.lto_chCoreAllocFromTop.340.374956d5,"e",%progbits
+ 1127 0000 789C8D54 		.ascii	"x\234\215TmhSW\030~\337{n\322\346\307\334`\350\017\035"
+ 1127      6D685357 
+ 1127      187EDF7B 
+ 1127      6ED2E6C7 
+ 1127      DC60E80F 
+ 1128 0015 A30AD58D 		.ascii	"\243\012\325\215\331\\\233vn\356\327$*\010\006\207\361"
+ 1128      D95C9B76 
+ 1128      6EEED724 
+ 1128      2A080687 
+ 1128      F1
+ 1129 0026 676124B7 		.ascii	"ga$\2677\366b\323[\356\215N\207\3405\335\012\352\017"
+ 1129      37F662D3 
+ 1129      5BEE8D4E 
+ 1129      87E035DD 
+ 1129      0AEA0F
+ 1130 0039 6B2B2A4D 		.ascii	"k+*M\354j\211(\202\214A\234\375\260\032?\252m\325VE"
+ 1130      EC6A8928 
+ 1130      828C419C 
+ 1130      FDB01A3F 
+ 1130      AA6DD556 
+ 1131 004e 505A51AC 		.ascii	"PZQ\254?6\006\245\325\254.?J\335{\316\315\3228D\204"
+ 1131      3F3606A5 
+ 1131      D5AC2E3F 
+ 1131      4ADD7BCE 
+ 1131      CDD23844 
+ 1132 0063 4BCE39CF 		.ascii	"K\3169\317y\316\373<\357s\016\371T\006\330\214\000\313"
+ 1132      79CEFB3C 
+ 1132      EF730EF9 
+ 1132      5406D88C 
+ 1132      00CB
+ 1133 0075 01001960 		.ascii	"\001\000\031`\353\341\003\022\330\266\375m\211\204\373"
+ 1133      EBE10312 
+ 1133      D8B6FD6D 
+ 1133      8984FB
+ 1134 0084 0E1F18ED 		.ascii	"\016\037\030\355M\313x\031\005\200\260W\302\275\330"
+ 1134      4DCB7819 
+ 1134      0580B057 
+ 1134      C2BDD8
+ 1135 0093 C6920C5B 		.ascii	"\306\222\014[Y\212\310r~\206X\366y\306\266s\247\022"
+ 1135      598AC872 
+ 1135      7E8658F6 
+ 1135      79C6B673 
+ 1135      A712
+ 1136 00a5 ED7F60F2 		.ascii	"\355\177`\362LFN1\011:\210p\0361M\305\001\210\310B\260"
+ 1136      4C464E31 
+ 1136      093A8870 
+ 1136      1E314DC5 
+ 1136      0188C842 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 36
+
+
+ 1137 00ba 82487787 		.ascii	"\202Hw\207\272m\333\003)\306\360\002\026q\010\210\234"
+ 1137      BA6DDB03 
+ 1137      29C6F002 
+ 1137      16710888 
+ 1137      9C
+ 1138 00cb 94386F8F 		.ascii	"\2248o\217\303\3733\317\223\261\347M\236\0349'xqt\210"
+ 1138      C3FB33CF 
+ 1138      93B1E74D 
+ 1138      9E1C3927 
+ 1138      78717488 
+ 1139 00df 7385827D 		.ascii	"s\205\202}\377/\330#9\322\373\221\017\345\304\236N\234"
+ 1139      FF2FD823 
+ 1139      39D2FB91 
+ 1139      0FE5C49E 
+ 1139      4E9C
+ 1140 00f1 6E5ED0B2 		.ascii	"n^\320\262\257\224\034b?\276\34112 \271\001/!w\016\300"
+ 1140      AF941C62 
+ 1140      3FBEE131 
+ 1140      3220B901 
+ 1140      2F21770E 
+ 1141 0106 25DC4073 		.ascii	"%\334@s\304\2148\355\246\020r#U@qtP{y$\231\030xL\247"
+ 1141      C48C38ED 
+ 1141      A6107223 
+ 1141      55407174 
+ 1141      507B7924 
+ 1142 011f AE10C684 		.ascii	"\256\020\306\204TZ\220\271\261\\\356\340\370\350\342"
+ 1142      545A90B9 
+ 1142      B15CEEE0 
+ 1142      F8E8E2
+ 1143 012e A4CDE370 		.ascii	"\244\315\343p\3415\344\245\0341\274\216\004E\236\271"
+ 1143      E135E4A5 
+ 1143      1C31BC8E 
+ 1143      04459EB9 
+ 1144 013e F2A6722D 		.ascii	"\362\246r-\255#=+\2575\331\203v\201\013\363\\'?\256"
+ 1144      AD233D2B 
+ 1144      AF35D983 
+ 1144      76810BF3 
+ 1144      5C273FAE 
+ 1145 0152 D63D9574 		.ascii	"\326=\225t\343\000\201Wy5 \177x\243\330_rr\366\023\307"
+ 1145      E3008157 
+ 1145      7935207F 
+ 1145      78A3D85F 
+ 1145      7272F613 
+ 1146 0167 A03C6FF0 		.ascii	"\240<o\360\347\03128H\230\013\346\365\346\336K/w\375"
+ 1146      E7193238 
+ 1146      48980BE6 
+ 1146      F5E6DE4B 
+ 1146      2F77FD
+ 1147 017a 841B8709 		.ascii	"\204\033\207\011\034*\350\335\022z\304A\212\352\327"
+ 1147      1C2AE8DD 
+ 1147      127AC441 
+ 1147      8AEAD7
+ 1148 0189 FBAE8C3D 		.ascii	"\373\256\214=\373\372\220\235y\370A\373\315\347\323"
+ 1148      FBFA909D 
+ 1148      79F841FB 
+ 1148      CDE7D3
+ 1149 0198 67577824 		.ascii	"gWx$\304n\244N{QF\274\210N\242p\210\361Ge\313hg\000"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 37
+
+
+ 1149      C46EA44E 
+ 1149      7B5146BC 
+ 1149      884EA270 
+ 1149      88F14765 
+ 1150 01b0 5A98E42C 		.ascii	"Z\230\344,\232h\361\027\332\023\027FP\214\275\013\370"
+ 1150      9A68F117 
+ 1150      DA131746 
+ 1150      508CBD0B 
+ 1150      F8
+ 1151 01c1 909D3CF2 		.ascii	"\220\235<\362\244\375(R\246\002\314\216y\004+{2\225"
+ 1151      A4FD2852 
+ 1151      A602CC8E 
+ 1151      79042B7B 
+ 1151      3295
+ 1152 01d3 CC3EFA98 		.ascii	"\314>\372\230Z\027p\177\3668r<^F\201\360G\350\302U\202"
+ 1152      5A17707F 
+ 1152      F638723C 
+ 1152      5E4681F0 
+ 1152      47E8C255 
+ 1153 01e8 F6E2D8EF 		.ascii	"\366\342\330\357OO \345\"h}O=x\023a\012\343\313\270"
+ 1153      4F4F20E5 
+ 1153      22687D4F 
+ 1153      3D781361 
+ 1153      0AE3CBB8 
+ 1154 01fc EB34BFD6 		.ascii	"\3534\277\326\245\003R3=\0007Me\376\354I\235F\034E\274"
+ 1154      A5035233 
+ 1154      3D00374D 
+ 1154      65FEEC49 
+ 1154      9D461C45 
+ 1155 0211 23925C3A 		.ascii	"#\222\\:(\366K\304\346=Ge\2723u1[\012<|^\367\345\344"
+ 1155      28F64BC4 
+ 1155      E63D4765 
+ 1155      BA337531 
+ 1155      5B0A3C7C 
+ 1156 0229 91BFC7CA 		.ascii	"\221\277\307\312\205\302?c\213\004r\376yv\023E\017\323"
+ 1156      85C23F63 
+ 1156      8B0472FE 
+ 1156      79761345 
+ 1156      0FD3
+ 1157 023b D8DCF961 		.ascii	"\330\334\371a\027s\377\204R\212\225v0\012\255\213I]"
+ 1157      1773FF84 
+ 1157      528A9576 
+ 1157      300AAD8B 
+ 1157      495D
+ 1158 024d 8C75310A 		.ascii	"\214u1\012\333\343X\276\204\304\020\307/;\275S\323\355"
+ 1158      DBE358BE 
+ 1158      84C410C7 
+ 1158      2F3BBD53 
+ 1158      D3ED
+ 1159 025f 096A7AD0 		.ascii	"\011jz\320\261\375\313\3701Gh\342\267\204#\323?.v\226"
+ 1159      B1FDCBF8 
+ 1159      314768E2 
+ 1159      B78423D3 
+ 1159      3F2E7696 
+ 1160 0273 157E261E 		.ascii	"\025~&\036,\311\3072\313c\031r\016\266\275*\3042\234"
+ 1160      2CC9C732 
+ 1160      CB631972 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 38
+
+
+ 1160      0EB6BD2A 
+ 1160      C4329C
+ 1161 0286 8F058A63 		.ascii	"\217\005\212c\2715\037\313\355\342X\362\001<\020Q\024"
+ 1161      B9351FCB 
+ 1161      EDE258F2 
+ 1161      013C1051 
+ 1161      14
+ 1162 0297 77DDFA8A 		.ascii	"w\335\372\212\272\036\316w\235n\233\341\177\007\360"
+ 1162      BA1ECE77 
+ 1162      9D6E9BE1 
+ 1162      7F07F0
+ 1163 02a6 12E39D5F 		.ascii	"\022\343\235_\362\016\200_-:\267\031\317\360\245\317"
+ 1163      F20E805F 
+ 1163      2D3AB719 
+ 1163      CFF0A5CF 
+ 1164 02b6 FF4D8DBF 		.ascii	"\377M\215\277N\017\353\301\330\216Z\335\250\371\301"
+ 1164      4E0FEBC1 
+ 1164      D88E5ADD 
+ 1164      A8F9C1
+ 1165 02c5 30B75B8D 		.ascii	"0\267[\215!U\363UVV\326\004\267\006\252|\033\252+6\255"
+ 1165      2155F355 
+ 1165      5656D604 
+ 1165      B706AA7C 
+ 1165      1BAA2B36 
+ 1166 02da 5F5711D6 		.ascii	"_W\021\326B\265\241\206Z\003\276\360z\025\372T~\312"
+ 1166      42B5A186 
+ 1166      5A03BEF0 
+ 1166      7A15FA54 
+ 1166      7ECA
+ 1167 02ec B0384F31 		.ascii	"\2608O1,\372\352\365\260b\231*mD\265\250j\230\232W\005"
+ 1167      2CFAEAF5 
+ 1167      B062992A 
+ 1167      6D44B5A8 
+ 1167      6A989A57 
+ 1168 0301 D9D27FD4 		.ascii	"\331\322\177\324\026\026!\336j_\270z\315\352\257}\340"
+ 1168      161621DE 
+ 1168      6A5FB87A 
+ 1168      CDEAAF7D 
+ 1168      E0
+ 1169 0312 0AD5EBDB 		.ascii	"\012\325\353\333\032\334F$bi1l\374\354\255U\315\230"
+ 1169      1ADC4624 
+ 1169      6269316C 
+ 1169      FCECAD55 
+ 1169      CD98
+ 1170 0324 A237A8F5 		.ascii	"\2427\250\365;j5\332\261v[\336:(\011\207,\355;S\367"
+ 1170      3B6A35DA 
+ 1170      B1765BDE 
+ 1170      3A280987 
+ 1170      2CED3B53 
+ 1171 0339 BFF5806A 		.ascii	"\277\365\200jD\243F\203\242\355\212)k\267\004\024\177"
+ 1171      44A34683 
+ 1171      A2ED8A29 
+ 1171      6BB70414 
+ 1171      7F
+ 1172 034a 20B831A8 		.ascii	" \2701\250\370IZ\331\370_\235\250\245[\337oSU\252U\365"
+ 1172      F8495AD9 
+ 1172      F85F9DA8 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 39
+
+
+ 1172      A55BDF6F 
+ 1172      5355AA55 
+ 1173 035f AE1A8D86 		.ascii	"\256\032\215\206\031\263x\225\235_U\004\210#\032\250"
+ 1173      19B37895 
+ 1173      9D5F5504 
+ 1173      88231AA8 
+ 1174 036f 838F02C1 		.ascii	"\203\217\002\301-e\334C\243\251\257,+_\005\222\011%"
+ 1174      2D65DC43 
+ 1174      A3A9AF2C 
+ 1174      2B5F0592 
+ 1174      0925
+ 1175 0381 D49F61EE 		.ascii	"\324\237a\356\206\177\001\320I\312r"
+ 1175      867F01D0 
+ 1175      49CA72
+ 1176              		.text
+ 1177              		.section	.gnu.lto_chCoreGetStatusX.341.374956d5,"e",%progbits
+ 1178 0000 789C754F 		.ascii	"x\234uO=O\002A\020\235w{w\370+\014\225\306\030@\220"
+ 1178      3D4F0241 
+ 1178      109D777B 
+ 1178      77F82B0C 
+ 1178      95C61840 
+ 1179 0015 8ACA04B5 		.ascii	"\212\312\004\265\322\012K\012\341\270D\242x\206\323"
+ 1179      D20A4B0A 
+ 1179      E1B844A2 
+ 1179      7886D3
+ 1180 0024 58B2A091 		.ascii	"X\262\240\221\304\006\301R\264 h\350l0~\200\311\225"
+ 1180      C406C152 
+ 1180      B42068E8 
+ 1180      6C307E80 
+ 1180      C995
+ 1181 0036 D626FE02 		.ascii	"\326&\376\002+M\264\260\321\002\243\263'\211\261p3;"
+ 1181      2B4DB4B0 
+ 1181      D102A3B3 
+ 1181      2789B170 
+ 1181      333B
+ 1182 0048 79333BEF 		.ascii	"y3;\357\275\331\004\210\226\211h\214/\004\241Q\337\327"
+ 1182      BDD90488 
+ 1182      9689688C 
+ 1182      2F04A151 
+ 1182      DFD7
+ 1183 005a 484A3913 		.ascii	"HJ9\023\320P\256\357\277\367\272:.\3417@%\015%\034\212"
+ 1183      D050AEEF 
+ 1183      BFF7BA3A 
+ 1183      2EE13740 
+ 1183      250D251C 
+ 1184 006f A64043B4 		.ascii	"\246@C\264yX\037\" 8\341I\371qz\324\253\232\315\216"
+ 1184      79581F22 
+ 1184      2038E149 
+ 1184      F9717AD4 
+ 1184      AB9ACD8E 
+ 1185 0083 A7B78546 		.ascii	"\247\267\205F'<p\001t\331@\035\223TG\271\360=\2777<"
+ 1185      273C7001 
+ 1185      74D9401D 
+ 1185      935447B9 
+ 1185      F03DBF37 
+ 1186 0098 39F8AA49 		.ascii	"9\370\252I\371\371\210\273q\023\324\026L\341$8\351\006"
+ 1186      F9F988BB 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 40
+
+
+ 1186      7113D416 
+ 1186      4CE12438 
+ 1186      E906
+ 1187 00aa 2901AA09 		.ascii	")\001\252\011\265\211\324!=\242\003\241\375\024e.\236"
+ 1187      B589D421 
+ 1187      3DA203A1 
+ 1187      FD14652E 
+ 1187      9E
+ 1188 00bb 215B017A 		.ascii	"![\001zE\245\3774\332\022\030\256a\200\030\355Bc\330"
+ 1188      45A5FF34 
+ 1188      DA1218AE 
+ 1188      618018ED 
+ 1188      4263D8
+ 1189 00ce 612F2ECE 		.ascii	"a/.\316\224\262\211k\340\0124\305\374\021\366\300\015"
+ 1189      94B2896B 
+ 1189      E00A34C5 
+ 1189      FC11F6C0 
+ 1189      0D
+ 1190 00df 8EFD557C 		.ascii	"\216\375U|\201xKh\377\320\372\177i\267L\203O\333\351"
+ 1190      81784B68 
+ 1190      FFD0FA7F 
+ 1190      69B74C83 
+ 1190      4FDBE9
+ 1191 00f2 EEBDE82D 		.ascii	"\356\275\350-!\330\233\331JgP}`hp\217\336P\0112T\006"
+ 1191      21D89BD9 
+ 1191      4A67507D 
+ 1191      6068708F 
+ 1191      DE500932 
+ 1192 0108 3581DF1F 		.ascii	"5\201\337\037\020\305\222\211tr%\237\315\2476\267ry"
+ 1192      10C59289 
+ 1192      7472259F 
+ 1192      CDA736B7 
+ 1192      7279
+ 1193 011a 27BDED14 		.ascii	"'\275\355\024W\335\215\214e\307\242\321h:\265\2648\035"
+ 1193      57DD8D8C 
+ 1193      65C7A2D1 
+ 1193      683AB5B4 
+ 1193      381D
+ 1194 012c 9B8F8716 		.ascii	"\233\217\207\026\346fCY;\223\313\254\347\034\232\014"
+ 1194      E6664359 
+ 1194      3B93CBAC 
+ 1194      E71C9A0C 
+ 1195 013c 87231C96 		.ascii	"\207#\034\226b9\256\232\2138.\307Z>\033q\213\026?\024"
+ 1195      6239AE9A 
+ 1195      8B382EC7 
+ 1195      5A3E1B71 
+ 1195      8B163F14 
+ 1196 0150 EC82E514 		.ascii	"\354\202\345\024\355\260E\337\336I}x"
+ 1196      EDB045DF 
+ 1196      DE497D78 
+ 1197              		.text
+ 1198              		.section	.gnu.lto_.symbol_nodes.374956d5,"e",%progbits
+ 1199 0000 789C758D 		.ascii	"x\234u\215\311\015\2000\020\003\275NB\332\240\026\032"
+ 1199      C90D8030 
+ 1199      1003BD4E 
+ 1199      42DAA016 
+ 1199      1A
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 41
+
+
+ 1200 0011 DBA403EA 		.ascii	"\333\244\003\352\241\010\356\343\211D#\220H\360#\363"
+ 1200      A108EEE3 
+ 1200      89442390 
+ 1200      48F023F3 
+ 1201 0021 B1A591E5 		.ascii	"\261\245\221\345\023\011\216T\204\204\225\266\007\024"
+ 1201      13098E54 
+ 1201      848495B6 
+ 1201      0714
+ 1202 002f E8421448 		.ascii	"\350B\024Hvp\003\021\233\\vJ\235\363 sr\242\312\235"
+ 1202      76700311 
+ 1202      9B5C764A 
+ 1202      9DF32073 
+ 1202      72A2CA9D 
+ 1203 0043 303F2BCE 		.ascii	"0?+\316T\026\345B5\245?\256T[\224\033\325\225\244\251"
+ 1203      5416E542 
+ 1203      35A53FAE 
+ 1203      545B941B 
+ 1203      D595A4A9 
+ 1204 0057 DEDDE58D 		.ascii	"\336\335\345\215w_\305\0036o8/"
+ 1204      775FC503 
+ 1204      366F382F 
+ 1205              		.text
+ 1206              		.section	.gnu.lto_.refs.374956d5,"e",%progbits
+ 1207 0000 789C4D88 		.ascii	"x\234M\210\267\001\000 \014\303d'\224\003\030x\205\377"
+ 1207      B7010020 
+ 1207      0CC36427 
+ 1207      94031878 
+ 1207      85FF
+ 1208 0012 1F236C4C 		.ascii	"\037#lL*\007H\244\304~\3548:Q:@\253\316&\332_\236\310"
+ 1208      2A0748A4 
+ 1208      C47EEC38 
+ 1208      3A513A40 
+ 1208      ABCE26DA 
+ 1209 0029 55011720 		.ascii	"U\001\027 \335\000\355"
+ 1209      DD00ED
+ 1210              		.text
+ 1211              		.section	.gnu.lto_.decls.374956d5,"e",%progbits
+ 1212 0000 789C9D55 		.ascii	"x\234\235U}p\023\325\026\277\347\336M\262\335\026\332"
+ 1212      7D7013D5 
+ 1212      16BFE7DE 
+ 1212      4DB2DD16 
+ 1212      DA
+ 1213 0011 8130FCF1 		.ascii	"\2010\374\361\034\3548:\324\217\022\2322\205\347_\305"
+ 1213      1CEC383A 
+ 1213      D48F129A 
+ 1213      3285E75F 
+ 1213      C5
+ 1214 0022 2ACA080E 		.ascii	"*\312\010\016cqF\034f\3264\233G24M_\223\252\370\327"
+ 1214      6371461C 
+ 1214      66D6349B 
+ 1214      4732344D 
+ 1214      5F93AAF8 
+ 1215 0037 4229AD53 		.ascii	"B)\255S\253\305\031\245|\250\214(\362\036\242\325\021"
+ 1215      ABC519A5 
+ 1215      7CA88C28 
+ 1215      F21EA2D5 
+ 1215      11
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 42
+
+
+ 1216 0048 1F90A235 		.ascii	"\037\220\2425\225R\241@\225\342\243h\2455R\003\242E"
+ 1216      9552A140 
+ 1216      95E2A368 
+ 1216      A5355203 
+ 1216      A245
+ 1217 005a A8B65610 		.ascii	"\250\266V\020\317\275\273\331\224\2660\352&g\367~\374"
+ 1217      CFBDBBD9 
+ 1217      94B630EA 
+ 1217      2667F77E 
+ 1217      FC
+ 1218 006b 7EBF73EE 		.ascii	"~\277s\356\271w\317\336\225F\310\016J\310R\264\253x"
+ 1218      B977CFDE 
+ 1218      9546C80E 
+ 1218      4AC852B4 
+ 1218      AB78
+ 1219 007d 3908219F 		.ascii	"9\010!\237\241a\227,C\213\022\343\262\243\305\320\332"
+ 1219      A161972C 
+ 1219      438B12E3 
+ 1219      B2A3C5D0 
+ 1219      DA
+ 1220 008e D10EA175 		.ascii	"\321\016\241u\240\0355\261\014\255\017\355[\264~r\355"
+ 1220      A01D35B1 
+ 1220      0CAD0FED 
+ 1220      5BB47E72 
+ 1220      ED
+ 1221 009f 550D06D7 		.ascii	"U\015\006\327\217\366\035Z/\332)\264\004Z\334\364\363"
+ 1221      8FF61D5A 
+ 1221      2FDA29B4 
+ 1221      045ADCF4 
+ 1221      F3
+ 1222 00b0 155A0F1A 		.ascii	"\025Z\017\032\230>n\244\267\036A2>\247\2409\321V\230"
+ 1222      983E6EA4 
+ 1222      B71E4132 
+ 1222      3EA7A039 
+ 1222      D15698
+ 1223 00c3 312E3375 		.ascii	"1.3u\223>\306\352\266\233\317\2761z/\376\005\275\036"
+ 1223      933EC6EA 
+ 1223      B69BCFBE 
+ 1223      317A2FFE 
+ 1223      05BD1E
+ 1224 00d6 5313CC1C 		.ascii	"S\023\314\034L\244\267\021\007\225\353\350\235G\273"
+ 1224      4CA4B711 
+ 1224      0795EBE8 
+ 1224      9D47BB
+ 1225 00e5 88368436 		.ascii	"\2106\2046\214v\320\3448\314|\376N\014Q\206f\343q\201"
+ 1225      8C76D0E4 
+ 1225      38CC7CFE 
+ 1225      4E0C5186 
+ 1225      66E37181 
+ 1226 00f9 11F7D8EB 		.ascii	"\021\367\330\353\345\277\351\343\350u|\034\232\300\307"
+ 1226      E5BFE9E3 
+ 1226      E8757C1C 
+ 1226      9AC0C7
+ 1227 0108 36303849 		.ascii	"608I\037Q3\037\217\335 '\237]''/0X\006\374pe\212\026"
+ 1227      1F51331F 
+ 1227      8FDD2027 
+ 1227      9F5D2727 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 43
+
+
+ 1227      2F305806 
+ 1228 0121 6194B874 		.ascii	"a\224\270tq\2756\235\300\007 @\005\351l\021GN\001\011"
+ 1228      71BD369D 
+ 1228      C0072040 
+ 1228      05E96C11 
+ 1228      474E0109 
+ 1229 0135 EF4EC8DE 		.ascii	"\357N\310\336\314\350\013\227\206\332\355J\213\256_"
+ 1229      CCE80B97 
+ 1229      86DAED4A 
+ 1229      8BAE5F
+ 1230 0144 D05BD6A6 		.ascii	"\320[\326\246\021\330\007\260\027\010\354\001T\371\037"
+ 1230      11D807B0 
+ 1230      1708EC01 
+ 1230      54F91F
+ 1231 0153 C06E80F7 		.ascii	"\300n\200\367\001a;\343\321\236\2143 \342\2214\0008"
+ 1231      01613BE3 
+ 1231      D19E8C33 
+ 1231      20E29134 
+ 1231      0038
+ 1232 0165 59803785 		.ascii	"Y\2007\205<\306\210S\247:\265k\214*La\232\322\0163r"
+ 1232      3CC68853 
+ 1232      A73AB56B 
+ 1232      8C2A4C61 
+ 1232      9AD20E33 
+ 1233 017a 0659A14C 		.ascii	"\006Y\241Ls2\025yG+d)6\231\322\204CSrF\340-\272\325"
+ 1233      73321579 
+ 1233      472B6429 
+ 1233      3699D284 
+ 1233      43537246 
+ 1234 0192 9E5DA84B 		.ascii	"\236]\250K\332\263\323\022\016\2356<\344\314/\304{\302"
+ 1234      DAB3D312 
+ 1234      0E9D363C 
+ 1234      E4CC2FC4 
+ 1234      7BC2
+ 1235 01a4 D10E1AB2 		.ascii	"\321\016\032\262\226Hr\026\266\022\016e\220m\255\267"
+ 1235      96487216 
+ 1235      B6120E65 
+ 1235      906DADB7 
+ 1236 01b4 6B4768ED 		.ascii	"kGh\355Lh\007Es;q%\205\262<#3\306bl\001\346Tnz{\232"
+ 1236      4C680745 
+ 1236      733B7125 
+ 1236      85B23C23 
+ 1236      33C6626C 
+ 1237 01cf 927064A2 		.ascii	"\222pd\242D\216\226\235\245eg\266\203M\323\024g\016"
+ 1237      448E969D 
+ 1237      A56567B6 
+ 1237      834DD314 
+ 1237      670E
+ 1238 01e1 C12034B7 		.ascii	"\301 4\267\273\220*\250,\311\355\340f\220\341\326\373"
+ 1238      BB902AA8 
+ 1238      2CC9EDE0 
+ 1238      6690E1D6 
+ 1238      FB
+ 1239 01f2 BE9FAED8 		.ascii	"\276\237\256\330\224\264\031\3319\204hd\001E]v5y\201"
+ 1239      94B419D9 
+ 1239      39846864 
+ 1239      01455D76 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 44
+
+
+ 1239      357981
+ 1240 0205 037D6AA9 		.ascii	"\003}j\251.@\216B\335\224=\230\300\015\2424\233\020"
+ 1240      2E408E42 
+ 1240      DD943D98 
+ 1240      C00DA234 
+ 1240      9B10
+ 1241 0217 5D923332 		.ascii	"]\22232@\307G\232\372\240\266\304\255\220\204\203\342"
+ 1241      40C7479A 
+ 1241      FAA0B6C4 
+ 1241      AD908483 
+ 1241      E2
+ 1242 0228 9453029D 		.ascii	"\224S\002\235B\212\251\330\011\300N\334z\343\307o`\336"
+ 1242      428AA9D8 
+ 1242      09C04EDC 
+ 1242      7AE3C76F 
+ 1242      60DE
+ 1243 023a 8077C1A8 		.ascii	"\200w\301\250\001I7b\234\357)5\321\034b\214Z\017\263"
+ 1243      01493762 
+ 1243      9CEF2935 
+ 1243      D11C628C 
+ 1243      5A0FB3
+ 1244 024d CD01D4D4 		.ascii	"\315\001\324\324\241\346\266\203\3011\235\360\373(q"
+ 1244      A1E6B683 
+ 1244      C1319DF0 
+ 1244      FB2871
+ 1245 025c 0B022624 		.ascii	"\013\002&$\251cpL\200\3055\233\334\207\000\323\321\034"
+ 1245      A963704C 
+ 1245      80C5359B 
+ 1245      DC8700D3 
+ 1245      D11C
+ 1246 026e C1BB26F0 		.ascii	"\301\273&\360\224$\261d\223!\021\243\203\347\246>Vs"
+ 1246      9424B164 
+ 1246      932111A3 
+ 1246      83E7A63E 
+ 1246      5673
+ 1247 0280 48E9C7BC 		.ascii	"H\351\307\274\351\315\365\035\014&7\024\022`!\343\020"
+ 1247      E9CDF51D 
+ 1247      0C263714 
+ 1247      126021E3 
+ 1247      10
+ 1248 0291 527108B3 		.ascii	"Rq\010\263\020U\023}\356\2602\035A\347u\335\011~h\001"
+ 1248      1055137D 
+ 1248      EEB0321D 
+ 1248      41E775DD 
+ 1248      097E6801 
+ 1249 02a5 F8883BF8 		.ascii	"\370\210;\370\030\265CB\347\271w\342\373\354\26746\352"
+ 1249      18B54342 
+ 1249      E7B977E2 
+ 1249      FBECB734 
+ 1249      36EA
+ 1250 02b7 C3433503 		.ascii	"\303C5\003\257\335\321\267G\327\253\021/s\014|\010x"
+ 1250      AFDDD1B7 
+ 1250      47D7AB11 
+ 1250      2F730C7C 
+ 1250      0878
+ 1251 02c9 5485EF0F 		.ascii	"T\205\357\017\221\260\037\240\031\012\372$v\0128s\363"
+ 1251      91B01FA0 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 45
+
+
+ 1251      190AFA24 
+ 1251      760A3873 
+ 1251      F3
+ 1252 02da 477BDF94 		.ascii	"G{\337\224$>\031\005\010\341\300\376x]\223]\014,\203"
+ 1252      243E1905 
+ 1252      08E1C0FE 
+ 1252      785D935D 
+ 1252      0C2C83
+ 1253 02ed 4FF8D9AE 		.ascii	"O\370\331\256\036\350\355\202$\342\000\037\331\325{"
+ 1253      1EE8ED82 
+ 1253      24E2001F 
+ 1253      D9D57B
+ 1254 02fc B45BB6E2 		.ascii	"\264[\266\342Ya\305s\020\345\333@\004\364\352\366s\215"
+ 1254      5961C573 
+ 1254      10E5DB40 
+ 1254      04F4EAF6 
+ 1254      738D
+ 1255 030e 94077421 		.ascii	"\224\007t!\021\377\367\016~:q\026Z\255HZ\255H\206\031"
+ 1255      11FFF70E 
+ 1255      7E3A7116 
+ 1255      5AAD485A 
+ 1255      AD488619 
+ 1256 0322 1B109174 		.ascii	"\033\020\221tw\304\272eNi\372Ou\215\236\265\006I\022"
+ 1256      77C4BA65 
+ 1256      4E69FA4F 
+ 1256      758D9EB5 
+ 1256      064912
+ 1257 0335 277D6A91 		.ascii	"'}j\221>\265H\3173VE9\251g\273~\305 \235\273\206t\330"
+ 1257      3EB548CF 
+ 1257      33564539 
+ 1257      A967BB7E 
+ 1257      C5209DBB 
+ 1258 034c 221DB648 		.ascii	"\"\035\266H\235\224m\020\244\015g\267'@\2206\325\214"
+ 1258      9D946D10 
+ 1258      A40D67B7 
+ 1258      27409036 
+ 1258      D58C
+ 1259 035e 261DB148 		.ascii	"&\035\261HG,\322z\312\376+H\247\337m\256\233l-\032S"
+ 1259      472CD27A 
+ 1259      CAFE2B48 
+ 1259      A7DF6DAE 
+ 1259      9B6C2D1A 
+ 1260 0373 915C75A7 		.ascii	"\221\\u\247\265\013\357\235\276\334\226.\026\035\255"
+ 1260      B50BEF9D 
+ 1260      BEDC962E 
+ 1260      161DAD
+ 1261 0382 5937B993 		.ascii	"Y7\271\223\227\2274\234\206c\226\3561K\267\232\262("
+ 1261      9797349C 
+ 1261      866396EE 
+ 1261      314BB79A 
+ 1261      B228
+ 1262 0394 35365A16 		.ascii	"56Z\026\033\335BX\233\030\270\011\256\202x\020vTx\356"
+ 1262      1BDD4258 
+ 1262      9B18B809 
+ 1262      AE827810 
+ 1262      765478EE 
+ 1263 03a8 68ABC797 		.ascii	"h\253\307\227\034kPB\217\255f\004\362a6\201\223\200"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 46
+
+
+ 1263      1C6B5042 
+ 1263      8FAD6604 
+ 1263      F2613681 
+ 1263      9380
+ 1264 03ba 08AC40FF 		.ascii	"\010\254@\377\007\370\202\357\311\340'\257\277\236\236"
+ 1264      07F882EF 
+ 1264      C9E027AF 
+ 1264      BF9E9E
+ 1265 03c9 210AD5D6 		.ascii	"!\012\325\326\230\004\335`\226*\002\247x\255\375\202"
+ 1265      9804DD60 
+ 1265      962A02A7 
+ 1265      78ADFD82 
+ 1266 03d9 2BD9EB36 		.ascii	"+\331\3536G\327\261[o\235\212\260\341\221\227vU9\266"
+ 1266      47D7B15B 
+ 1266      6F9D8AB0 
+ 1266      E1919776 
+ 1266      5539B6
+ 1267 03ec 6055CB40 		.ascii	"`U\313@\004\234\000\370:Eq\241\345\021D5\355\255\302"
+ 1267      049C00F8 
+ 1267      3A4571A1 
+ 1267      E5114435 
+ 1267      EDADC2
+ 1268 03ff 0419902F 		.ascii	"\004\031\220/\307A\366\001\301%\256\325\365\026\211"
+ 1268      C741F601 
+ 1268      C125AED5 
+ 1268      F51689
+ 1269 040e 4017C071 		.ascii	"@\027\300q>\3615_,|\005\320\303\227\314\352\231\330"
+ 1269      3EF1355F 
+ 1269      2C7C05D0 
+ 1269      C397CCEA 
+ 1269      99D8
+ 1270 0420 DB5DFD43 		.ascii	"\333]\375C0u,\030N\303\0308Bw\327\306\366L\272\255\261"
+ 1270      30752C18 
+ 1270      4EC31838 
+ 1270      4277D7C6 
+ 1270      F64CBAAD 
+ 1271 0435 411F6EAE 		.ascii	"A\037n\256\033)X\215p\350\005\370\\\300\222>>\007Rp"
+ 1271      1B29588D 
+ 1271      70E805F8 
+ 1271      5CC0923E 
+ 1271      3E075270 
+ 1272 0449 05D806A1 		.ascii	"\005\330\006\241\335\325\275\2513m\212\241\3758.\\$"
+ 1272      DDD5BDA9 
+ 1272      336D8AA1 
+ 1272      FD382E5C 
+ 1272      24
+ 1273 045a 3A0EE61B 		.ascii	":\016\346\033\326{\251\271A\276\255\021\363\262\263"
+ 1273      D67BA9B9 
+ 1273      41BEAD11 
+ 1273      F3B2B3
+ 1274 0469 F590AEC3 		.ascii	"\365\220\256\303l\234\202o\254\015\371\206'\347\015"
+ 1274      6C9C826F 
+ 1274      AC0DF986 
+ 1274      27E70D
+ 1275 0478 A1F3D31B 		.ascii	"\241\363\323\033\007\006\025\216lzk\233\336\222\005"
+ 1275      0706158E 
+ 1275      6C7A6B9B 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 47
+
+
+ 1275      DE9205
+ 1276 0487 1C78C602 		.ascii	"\034x\306\002\2361\316\365\305];\276\225Si\356M%\344"
+ 1276      9E31CEF5 
+ 1276      C55D3BBE 
+ 1276      955369EE 
+ 1276      4D25E4
+ 1277 049a 3B03D078 		.ascii	";\003\320xiKgf\012\020O\001\022 \276C3\255\357\320L"
+ 1277      694B6766 
+ 1277      0A104F01 
+ 1277      1220BE43 
+ 1277      33ADEFD0 
+ 1278 04af DCE1F784 		.ascii	"\334\341\367\204\353\363\007\316vL\032\377\225\371\036"
+ 1278      EBF307CE 
+ 1278      764C1AFF 
+ 1278      95F91E
+ 1279 04be 1083CB3E 		.ascii	"\020\203\313>\007p\226\357\361\356\037/7\331\024\335"
+ 1279      077096EF 
+ 1279      F1EE1F2F 
+ 1279      37D914DD 
+ 1280 04ce 84E1C949 		.ascii	"\204\341\311IJ\377\200`\027\314fQ\256f\277\322u\242"
+ 1280      4AFF8060 
+ 1280      17CC6651 
+ 1280      AE66BFD2 
+ 1280      75A2
+ 1281 04e0 D3A1FC03 		.ascii	"\323\241\374\003\000\377cN\315\217\000\370\262\301\005"
+ 1281      00FF634E 
+ 1281      CD8F00F8 
+ 1281      B2C105
+ 1282 04ef 809FB0A4 		.ascii	"\200\237\260\244\016\000\036\375\3137\343\023\305Ol"
+ 1282      0E001EFD 
+ 1282      CB37E313 
+ 1282      C54F6C
+ 1283 04fe 1B696656 		.ascii	"\033ifV\032\007R\347\373\"\010\007\306Y\265#\362\315"
+ 1283      1A0752E7 
+ 1283      FB220807 
+ 1283      C659B523 
+ 1283      F2CD
+ 1284 0510 BDB587D3 		.ascii	"\275\265\207\323&\012cP\204q\011\004\322!N\365<\304"
+ 1284      260A6350 
+ 1284      84710904 
+ 1284      D2214EF5 
+ 1284      3CC4
+ 1285 0522 1F8FF7C7 		.ascii	"\037\217\367\3072G+\377\002\3603\307\017\201\340\360"
+ 1285      32472BFF 
+ 1285      02F033C7 
+ 1285      0F81E0F0 
+ 1286 0532 0C7CD0BF 		.ascii	"\014|\320\277\351\025)\225\266\203\251\264\015\213-"
+ 1286      E9152995 
+ 1286      B683A9B4 
+ 1286      0D8B2D
+ 1287 0541 602D0C5F 		.ascii	"`-\014_\007\221\254\272X\353\026^\240`\304\2406\324"
+ 1287      0791ACBA 
+ 1287      58EB165E 
+ 1287      A060C4A0 
+ 1287      36D4
+ 1288 0553 761588F2 		.ascii	"v\025\210\362t\336(`\247\3527>\343\230\240Z^Ao\227\261"
+ 1288      74DE2860 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 48
+
+
+ 1288      A7EA373E 
+ 1288      E398A05A 
+ 1288      5E416F97 
+ 1289 0568 714B0396 		.ascii	"qK\003\226\311\341W\276\034\230\214\247\037\023\360"
+ 1289      C9E157BE 
+ 1289      1C988CA7 
+ 1289      1F13F0
+ 1290 0577 B113A7E0 		.ascii	"\261\023\247\340Wc\247\3417\200\337y/\371\236\236\264"
+ 1290      5763A7E1 
+ 1290      3780DF79 
+ 1290      2FF99E9E 
+ 1290      B4
+ 1291 0588 B1AD92C1 		.ascii	"\261\255\222\301y?~\341D^\254J\307r\326\360\000/\254"
+ 1291      793F7EE1 
+ 1291      445EAC4A 
+ 1291      C772D6F0 
+ 1291      002FAC
+ 1292 059b 57CDD321 		.ascii	"W\315\323!>q\026c\277\215\035\227\306\005*\024F\372"
+ 1292      3E711663 
+ 1292      BF8D1D97 
+ 1292      C6052A14 
+ 1292      46FA
+ 1293 05ad 7B373AA2 		.ascii	"{7:\242Fq^s\273(\316\253\251\341w\015\205*\212\275\244"
+ 1293      46715E73 
+ 1293      BB28CEAB 
+ 1293      A9E1770D 
+ 1293      852A8ABD 
+ 1294 05c2 CA311B5B 		.ascii	"\3121\033[oK\372\355\354\276\306\357Zj\372\255\246\330"
+ 1294      6F4BFAED 
+ 1294      ECBEC6EF 
+ 1294      5A6AFAAD 
+ 1294      A6D8
+ 1295 05d4 B62A958D 		.ascii	"\266*\225\215\275l\273\256\337W\307\370]g\372\255\241"
+ 1295      BD6CBBAE 
+ 1295      DF57C7F8 
+ 1295      5D67FAAD 
+ 1295      A1
+ 1296 05e5 504BB197 		.ascii	"PK\261\227Ti\263\221;f\315r\341\337\353\017\224\004"
+ 1296      5469B391 
+ 1296      3B66CD72 
+ 1296      E1DFEB0F 
+ 1296      9404
+ 1297 05f7 4261775E 		.ascii	"Baw^^\236+\024\306\177i\240\304\025\256\360\342D\320"
+ 1297      5E9E2B14 
+ 1297      C67F69A0 
+ 1297      C415AEF0 
+ 1297      E244D0
+ 1298 060a 17F4862A 		.ascii	"\027\364\206*|\263\274\362\375\017=\222]\2247\227L\033"
+ 1298      7CB3BCF2 
+ 1298      FD0F3D92 
+ 1298      5D943797 
+ 1298      4C1B
+ 1299 061c 35386B8E 		.ascii	"58k\216\273d\316?\013\346\271\211=\034x\332\247FX^\001"
+ 1299      BB64CE3F 
+ 1299      0BE6B989 
+ 1299      3D1C78DA 
+ 1299      A746585E 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 49
+
+
+ 1300 0631 C9F05404 		.ascii	"\311\360T\004\237\230\353\313\015\336\371\257r\242 "
+ 1300      9F98EBCB 
+ 1300      0DDEF9AF 
+ 1300      72A220
+ 1301 0640 30E27B2A 		.ascii	"0\342{*78\207\244\253*g\251\201\262@\304]t\367\362\""
+ 1301      373887A4 
+ 1301      AB2A67A9 
+ 1301      81B240C4 
+ 1301      5D74F7F2 
+ 1302 0655 EEB53852 		.ascii	"\356\2658R\251\005B\313\237\014U\254\014\227{\274>\036"
+ 1302      A90542CB 
+ 1302      9F0C55AC 
+ 1302      0C977BBC 
+ 1302      3E1E
+ 1303 0667 C3F2E2A5 		.ascii	"\303\362\342\245\213\363\335\013\346\344.\272\357\336"
+ 1303      8BF3DD0B 
+ 1303      E6E42EBA 
+ 1303      EFDE
+ 1304 0675 DC129F47 		.ascii	"\334\022\237G\363\224i!r\347\237\217\2258\275\376\""
+ 1304      F3946921 
+ 1304      72E79F8F 
+ 1304      9538BDFE 
+ 1304      22
+ 1305 0686 6CCD2F2D 		.ascii	"l\315/-\015y\027T\204\202\367x\302\276\205S\307\014"
+ 1305      0D791754 
+ 1305      8482F778 
+ 1305      C2BE8553 
+ 1305      C70C
+ 1306 0698 2E0D958F 		.ascii	".\015\225\217\033\343\300)\343qY\306\320\375\276Hq\304"
+ 1306      1BE3C029 
+ 1306      E37159C6 
+ 1306      D0FDBE48 
+ 1306      71C4
+ 1307 06aa 13A90C3F 		.ascii	"\023\251\014?\252x\375\252\351\316Q\202\034l;*\003e"
+ 1307      AA78FDAA 
+ 1307      E9CE5182 
+ 1307      1C6C3B2A 
+ 1307      0365
+ 1308 06bc 91796AC4 		.ascii	"\221yj\304\036\011\225c\327u\203p\003e\336\322J\315"
+ 1308      1E099563 
+ 1308      D7758370 
+ 1308      0365DED2 
+ 1308      4ACD
+ 1309 06ce 372A643F 		.ascii	"7*d?I3\233jd\222\252\372}\236r\225\353\252j\206\331"
+ 1309      49339B6A 
+ 1309      6492AAFA 
+ 1309      7D9E7295 
+ 1309      EBAA6A86 
+ 1310 06e3 F39569AA 		.ascii	"\363\225i\252*s\037\371n5\"y\375\236\012\004\206}\021"
+ 1310      2A731FF9 
+ 1310      6E352279 
+ 1310      FD9E0A04 
+ 1310      867D11
+ 1311 06f6 F59EF9C5 		.ascii	"\365\236\371\305\367-yx\341$O\351\223\236UaLoi\240\314"
+ 1311      F72D7978 
+ 1311      E1244FE9 
+ 1311      939E5561 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 50
+
+
+ 1311      4C6F69A0 
+ 1312 070b 5734A17B 		.ascii	"W4\241{o(\030\014\225\271|OE\\\363\037^\354*Z\\\274"
+ 1312      6F28180C 
+ 1312      95B97C4F 
+ 1312      455CF31F 
+ 1312      5EEC2A5A 
+ 1313 0721 B0D8C557 		.ascii	"\260\330\305W\346Z\230\014)\030\016\204\325\025^/\017"
+ 1313      E65A980C 
+ 1313      29180E84 
+ 1313      D5155E2F 
+ 1313      0F
+ 1314 0732 C9EB2F5E 		.ascii	"\311\353/^\025^\024\362\256\314\231P\255\"2j%\341Ua"
+ 1314      155E14F2 
+ 1314      AECC9950 
+ 1314      AD22326A 
+ 1314      25E15561 
+ 1315 0746 4E29C7ED 		.ascii	"N)\307\355V1q+\363o\024\000G\205y\010O\314\315]\214"
+ 1315      5631712B 
+ 1315      F36F1400 
+ 1315      47857908 
+ 1315      4FCCCD5D 
+ 1316 075b 183307E9 		.ascii	"\0303\007\351\302\341#e\234\237.\224*E\373\017\232\336"
+ 1316      C2E12365 
+ 1316      9C9F2E94 
+ 1316      2A45FB0F 
+ 1316      9ADE
+ 1317 076d CC90     		.ascii	"\314\220"
+ 1318              		.text
+ 1319              		.section	.gnu.lto_.symtab.374956d5,"e",%progbits
+ 1320 0000 5F5F636F 		.ascii	"__core_init\000"
+ 1320      72655F69 
+ 1320      6E697400 
+ 1321 000c 00       		.ascii	"\000"
+ 1322 000d 00       		.ascii	"\000"
+ 1323 000e 00       		.ascii	"\000"
+ 1324 000f 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1324      00000000 
+ 1325 0017 C2000000 		.ascii	"\302\000\000\000"
+ 1326 001b 63685F6D 		.ascii	"ch_memcore\000"
+ 1326      656D636F 
+ 1326      726500
+ 1327 0026 00       		.ascii	"\000"
+ 1328 0027 00       		.ascii	"\000"
+ 1329 0028 00       		.ascii	"\000"
+ 1330 0029 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1330      00000000 
+ 1331 0031 E1000000 		.ascii	"\341\000\000\000"
+ 1332 0035 6368436F 		.ascii	"chCoreAllocFromBaseI\000"
+ 1332      7265416C 
+ 1332      6C6F6346 
+ 1332      726F6D42 
+ 1332      61736549 
+ 1333 004a 00       		.ascii	"\000"
+ 1334 004b 00       		.ascii	"\000"
+ 1335 004c 00       		.ascii	"\000"
+ 1336 004d 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1336      00000000 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 51
+
+
+ 1337 0055 C8000000 		.ascii	"\310\000\000\000"
+ 1338 0059 6368436F 		.ascii	"chCoreAllocFromTopI\000"
+ 1338      7265416C 
+ 1338      6C6F6346 
+ 1338      726F6D54 
+ 1338      6F704900 
+ 1339 006d 00       		.ascii	"\000"
+ 1340 006e 00       		.ascii	"\000"
+ 1341 006f 00       		.ascii	"\000"
+ 1342 0070 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1342      00000000 
+ 1343 0078 CA000000 		.ascii	"\312\000\000\000"
+ 1344 007c 6368436F 		.ascii	"chCoreAllocFromBase\000"
+ 1344      7265416C 
+ 1344      6C6F6346 
+ 1344      726F6D42 
+ 1344      61736500 
+ 1345 0090 00       		.ascii	"\000"
+ 1346 0091 00       		.ascii	"\000"
+ 1347 0092 00       		.ascii	"\000"
+ 1348 0093 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1348      00000000 
+ 1349 009b CC000000 		.ascii	"\314\000\000\000"
+ 1350 009f 6368436F 		.ascii	"chCoreAllocFromTop\000"
+ 1350      7265416C 
+ 1350      6C6F6346 
+ 1350      726F6D54 
+ 1350      6F7000
+ 1351 00b2 00       		.ascii	"\000"
+ 1352 00b3 00       		.ascii	"\000"
+ 1353 00b4 00       		.ascii	"\000"
+ 1354 00b5 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1354      00000000 
+ 1355 00bd CE000000 		.ascii	"\316\000\000\000"
+ 1356 00c1 6368436F 		.ascii	"chCoreGetStatusX\000"
+ 1356      72654765 
+ 1356      74537461 
+ 1356      74757358 
+ 1356      00
+ 1357 00d2 00       		.ascii	"\000"
+ 1358 00d3 00       		.ascii	"\000"
+ 1359 00d4 00       		.ascii	"\000"
+ 1360 00d5 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1360      00000000 
+ 1361 00dd D1000000 		.ascii	"\321\000\000\000"
+ 1362 00e1 5F5F6865 		.ascii	"__heap_base__\000"
+ 1362      61705F62 
+ 1362      6173655F 
+ 1362      5F00
+ 1363 00ef 00       		.ascii	"\000"
+ 1364 00f0 02       		.ascii	"\002"
+ 1365 00f1 00       		.ascii	"\000"
+ 1366 00f2 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1366      00000000 
+ 1367 00fa E4000000 		.ascii	"\344\000\000\000"
+ 1368 00fe 5F5F6865 		.ascii	"__heap_end__\000"
+ 1368      61705F65 
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 52
+
+
+ 1368      6E645F5F 
+ 1368      00
+ 1369 010b 00       		.ascii	"\000"
+ 1370 010c 02       		.ascii	"\002"
+ 1371 010d 00       		.ascii	"\000"
+ 1372 010e 00000000 		.ascii	"\000\000\000\000\000\000\000\000"
+ 1372      00000000 
+ 1373 0116 E6000000 		.ascii	"\346\000\000\000"
+ 1374              		.text
+ 1375              		.section	.gnu.lto_.ext_symtab.374956d5,"e",%progbits
+ 1376 0000 01       		.ascii	"\001"
+ 1377 0001 01       		.ascii	"\001"
+ 1378 0002 00       		.ascii	"\000"
+ 1379 0003 02       		.ascii	"\002"
+ 1380 0004 01       		.ascii	"\001"
+ 1381 0005 01       		.ascii	"\001"
+ 1382 0006 00       		.ascii	"\000"
+ 1383 0007 01       		.ascii	"\001"
+ 1384 0008 00       		.ascii	"\000"
+ 1385 0009 01       		.ascii	"\001"
+ 1386 000a 00       		.ascii	"\000"
+ 1387 000b 01       		.ascii	"\001"
+ 1388 000c 00       		.ascii	"\000"
+ 1389 000d 01       		.ascii	"\001"
+ 1390 000e 00       		.ascii	"\000"
+ 1391 000f 02       		.ascii	"\002"
+ 1392 0010 01       		.ascii	"\001"
+ 1393 0011 02       		.ascii	"\002"
+ 1394 0012 01       		.ascii	"\001"
+ 1395              		.text
+ 1396              		.section	.gnu.lto_.opts,"e",%progbits
+ 1397 0000 272D666E 		.ascii	"'-fno-openmp' '-fno-openacc' '-fno-pie' '-fcf-prote"
+ 1397      6F2D6F70 
+ 1397      656E6D70 
+ 1397      2720272D 
+ 1397      666E6F2D 
+ 1398 0033 6374696F 		.ascii	"ction=none' '-g' '-mcpu=cortex-m4' '-mthumb' '-mflo"
+ 1398      6E3D6E6F 
+ 1398      6E652720 
+ 1398      272D6727 
+ 1398      20272D6D 
+ 1399 0066 61742D61 		.ascii	"at-abi=hard' '-mfpu=fpv4-sp-d16' '-mlibarch=armv7e-"
+ 1399      62693D68 
+ 1399      61726427 
+ 1399      20272D6D 
+ 1399      6670753D 
+ 1400 0099 6D2B6670 		.ascii	"m+fp' '-march=armv7e-m+fp' '-O2' '-fomit-frame-poin"
+ 1400      2720272D 
+ 1400      6D617263 
+ 1400      683D6172 
+ 1400      6D763765 
+ 1401 00cc 74657227 		.ascii	"ter' '-falign-functions=16' '-ffunction-sections' '"
+ 1401      20272D66 
+ 1401      616C6967 
+ 1401      6E2D6675 
+ 1401      6E637469 
+ 1402 00ff 2D666461 		.ascii	"-fdata-sections' '-fno-common' '-flto' '-Xassembler"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 53
+
+
+ 1402      74612D73 
+ 1402      65637469 
+ 1402      6F6E7327 
+ 1402      20272D66 
+ 1403 0132 2720272D 		.ascii	"' '-alms=./build/lst/chmemcore.lst'\000"
+ 1403      616C6D73 
+ 1403      3D2E2F62 
+ 1403      75696C64 
+ 1403      2F6C7374 
+ 1404              		.text
+ 1405              		.comm	__gnu_lto_slim,1,1
+ 1406              		.ident	"GCC: (GNU Arm Embedded Toolchain 10.3-2021.10) 10.3.1 20210824 (release)"
+ARM GAS  C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s 			page 54
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 chmemcore.c
+C:\Users\furja\AppData\Local\Temp\cceX1DeQ.s:28     .gnu.debuglto_.debug_info:00000000 chmemcore.c.42b49682
+                            *COM*:00000001 __gnu_lto_slim
+
+NO UNDEFINED SYMBOLS
